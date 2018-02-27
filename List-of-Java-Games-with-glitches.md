@@ -2,8 +2,8 @@
 	
 >\-  List of buggy/unplayable games.
 
-**Game Type:** Touchscreen \- **(T)**, Non\-Touchscreen \- **(NT)**
-**Orientation:** Landscape \- **(L)**, Portrait \- **(P)**
+**Game Type:** Touchscreen \- **(T)**, Non\-Touchscreen \- **(NT)**<br>
+**Orientation:** Landscape \- **(L)**, Portrait \- **(P)**<br>
 **Screenshot:** <a href="#">▣</a> - Click to view.
 
 
@@ -14,14 +14,14 @@
 |1. ~~Block Breaker 3 Unlimited~~|Graphical Bug. [▣](https://user-images.githubusercontent.com/36059629/35844939-e40682d0-0b4a-11e8-8e8a-22b2192b44be.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/35848599-aaf1c1e4-0b59-11e8-9dd9-ba5be41e6600.png)|T|360x640|P| 
 |2. ~~Miami Nights 2~~|Graphical Bug:<br/>\- The title screen's image is not full. [▣](https://user-images.githubusercontent.com/36059629/35887627-e13a58f8-0bcf-11e8-8627-60685d770cc7.jpg)<br/>\- Tried to fix by activating buffered clearing, the title screen's image was fixed but the game's background becomes black and it flickers when touched. [▣](https://user-images.githubusercontent.com/36059629/35888064-63425e4e-0bd1-11e8-8359-d78ba0268005.jpg)|T|640x360|L| 
 |3. ~~My Life in New York and World at Arms~~&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;  | Graphical Bug: Arrow buttons.<br/>My Life in New York: [▣](https://user-images.githubusercontent.com/36059629/35889126-382b63f0-0bd5-11e8-8f26-b1f823d61adf.jpg)<br/> World at Arms [▣](https://user-images.githubusercontent.com/36059629/35845251-8dcaa28c-0b4c-11e8-98cd-c3f4b90d64c1.jpg)<br/>World at War via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/35848059-99a60ae6-0b57-11e8-8baa-ce23280ac2f9.png)|T|640x360|L| 
-|4. ~~Splinter Cell~~ |   #96 Repetitive Image.  | NT   | 176x208  | P  |  
-|5. ~~Splinter Cell Conviction~~   | #96  Repetitive Image. [▣](https://user-images.githubusercontent.com/22563129/36175011-0fcba2e8-1149-11e8-9cbd-7f50f246ccce.png)| T  |   480x800 |  L |  
-|6. ~~Warcraft 3 RUS~~ |  #96  | NT | 240x320  | P  |     
+|4. ~~Splinter Cell~~ | <a href="https://github.com/nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image.  | NT   | 176x208  | P  |  
+|5. ~~Splinter Cell Conviction~~   | <a href="https://github.com/nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image. [▣](https://user-images.githubusercontent.com/22563129/36175011-0fcba2e8-1149-11e8-9cbd-7f50f246ccce.png)| T  |   480x800 |  L |  
+|6. ~~Warcraft 3 RUS~~ |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/96">#96</a>   | NT | 240x320  | P  |     
 |  7. ~~MU Blood Empire~~ |  Graphical Bug when moving diagonally. [▣](https://user-images.githubusercontent.com/36059629/36263287-d981adba-12a4-11e8-931b-6d4e7f077766.jpg) | NT   |  240x320  | P   | 
-|  8. ~~Holy Wars~~  |  #124 (Same issue like arrow button graphical bug from no. 3) Flip barrel. [▣](https://user-images.githubusercontent.com/36059629/36313372-468ddd12-136c-11e8-879f-219d727f3b2b.jpg)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36335970-d76b1834-13be-11e8-93bf-a019aacb878d.png)| NT   |240x320    | P   | 
-|  9. ~~God of War~~ |  #119, #124 (Same issue like arrow button graphical bug from no. 3) Flip image, Slow FPS(Recommended Midlet Version for fast fps: 1.4.32) [▣](https://user-images.githubusercontent.com/36059629/36336358-05be2494-13c2-11e8-9fc7-28f147e0ba5e.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36336405-6ee1589c-13c2-11e8-8939-47027316b45a.png)|NT    | 240x320  | P   |  
-|  10. ~~Dragon Island~~  |   #110 Graphical Bug: Invisible Status. [▣](https://user-images.githubusercontent.com/22563129/36336448-cd22a5d2-13c2-11e8-9542-874c0a6a9538.png)| NT   | 240x320   |  P  | 
-|  11. ~~Tower Bloxx 3D~~  |   #120 Texture Problem. | NT   |  240x320  |    P|   
+|  8. ~~Holy Wars~~  | <a href="https://github.com/nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip barrel. [▣](https://user-images.githubusercontent.com/36059629/36313372-468ddd12-136c-11e8-879f-219d727f3b2b.jpg)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36335970-d76b1834-13be-11e8-93bf-a019aacb878d.png)| NT   |240x320    | P   | 
+|  9. ~~God of War~~ |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/119">#119</a>, <a href="https://github.com/nikita36078/J2ME-Loader/issues/96">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip image, Slow FPS(Recommended Midlet Version for fast fps: 1.4.32) [▣](https://user-images.githubusercontent.com/36059629/36336358-05be2494-13c2-11e8-9fc7-28f147e0ba5e.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36336405-6ee1589c-13c2-11e8-8939-47027316b45a.png)|NT    | 240x320  | P   |  
+|  10. ~~Dragon Island~~  |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/110">#110</a>  Graphical Bug: Invisible Status. [▣](https://user-images.githubusercontent.com/22563129/36336448-cd22a5d2-13c2-11e8-9542-874c0a6a9538.png)| NT   | 240x320   |  P  | 
+|  11. ~~Tower Bloxx 3D~~  |   <a href="https://github.com/nikita36078/J2ME-Loader/issues/120">#120</a>  Texture Problem. | NT   |  240x320  |    P|   
 |12. ~~Spore Origins~~|WhiteScreen only|T|640x360|L|
 |13. ~~Narnia 3~~| v1.1.0: Game will crash while in loading screen. (Recommended Midlet Version: v1.0.7  for SATIO/Vivaz)  |T|640x360|L|
 |    |    |    |     |    |  
@@ -74,7 +74,7 @@
 
 <a name="Bottom" id="user-content-bot"></a>
 	
-List of Tested Java Games (Touchscreen): #99 
-List of Tested Java Games (Non-Touchscreen): #108
+<a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-Of-Tested-Java-Games-(Touchscreen)">List of Tested Java Games (Touchscreen)</a><br>
+<a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Tested-Java-Games-(Non-Touchscreen)">List of Tested Java Games (Non-Touchscreen)</a><br>
 
 <b>Nav:</b> [ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Not-Fixed</a> | <a href="#user-content-top">Top</a> ]
