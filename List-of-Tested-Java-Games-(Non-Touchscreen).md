@@ -8,11 +8,15 @@
 | Game Name | Midlet Version| Size(s) | Orientation |
 | :---         |     :---:      |     :---:      |    :---:      |
 |   1000 Words   |   1.0.0|240x320   |  P    |
+|300|1.0 1|240x320|P|
 |   Air Strike 1944   |   1.0.0|240x320   |  P    |
 |    Ancient Empires II  | 1.0.2| 240x320   |  P    |
 |   And 1  Street Basketball  |  1.0.1| 240x320   |  P    |
 |    Brothers & Arms Earned in Blood  |1.0.0| 240x320   |  P    |
 |Command and Conquer|4.17.98|240x320|P|
+|Dragon Island|1.0.2|240x320|P|
+|Fantasy Warrior 2 - Evil|1.0.2|240x320|P|
+|Fantasy Warrior 2 - Good|1.0.39|240x320|P|
 |God Of War|1.4.32|240x320|P|
 |   Hamster Mansion   |  1.0.1| 240x320   |  P    |
 |   Heroes Lore Wind of Soltia   | 0.0.2 | 240x320   |  P    |
