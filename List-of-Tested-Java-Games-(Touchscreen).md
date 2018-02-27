@@ -3,7 +3,7 @@
 
 **(AR)** - Auto-Rotation Enabled.
 
-| Game Name | Size(s) | Orientation |
+| Game Name | Screen Resolution | Orientation |
 | :---         |     :---:      |     :---:      |
 |  A Good Day To Die Hard  | 640x360      |  L (AR) |
 | Age Of Empires III   | 360x640     | P  |
