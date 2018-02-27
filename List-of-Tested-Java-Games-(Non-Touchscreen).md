@@ -1,3 +1,6 @@
+<a name="Top" id="user-content-top"></a>
+<a href="#user-content-bot">Go to bottom</a>
+
 # **Non-Touchscreen Games**
 >\- All the games that are listed here are tested to work with J2ME Loader. 
 
@@ -47,3 +50,6 @@
 >**\- Nokia 5800 Xpress Music** - 360x640/640x360  
 **\- Samsung GT-5230** - 240x400  
 **\- Nokia 6300, Nokia 5300, N73, N95** - 240x320
+
+<a name="Bottom" id="user-content-bot"></a>
+<a href="#user-content-top">Go to top</a>
