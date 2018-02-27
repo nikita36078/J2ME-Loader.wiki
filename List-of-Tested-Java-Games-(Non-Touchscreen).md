@@ -5,7 +5,7 @@
 >\- All the games that are listed here are tested to work with J2ME Loader. 
 
 
-| Game Name | Midlet Version| Size(s) | Orientation |
+| Game Name | Midlet Version| Screen Resolution | Orientation |
 | :---         |     :---:      |     :---:      |    :---:      |
 |   1000 Words   |   1.0.0|240x320   |  P    |
 |300|1.0 1|240x320|P|
