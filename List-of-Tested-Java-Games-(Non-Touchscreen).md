@@ -2,35 +2,43 @@
 >\- All the games that are listed here are tested to work with J2ME Loader. 
 
 
-| Game Name | Size(s) | Orientation |
-| :---         |     :---:      |     :---:      |
-|   1000 Words   |   240x320   |  P    |
-|   Air Strike 1944   |   240x320   |  P    |
-|    Ancient Empires II  |   240x320   |  P    |
-|   And 1  Street Basketball  |   240x320   |  P    |
-|    Brothers & Arms Earned in Blood  | 240x320   |  P    |
-|   Hamster Mansion   |   240x320   |  P    |
-|   Heroes Lore Wind of Soltia   |   240x320   |  P    |
-|    Icy Tower Me  |   240x320   |  P    |
-|   Kasparov Chess   |   240x320   |  P    |
-|   Madagascar Escape 2 Africa   |   240x320   |  P    |
-|   MU Blood Empire   |   240x320   |  P    |
-|    Prince Of Persia Warrior Within  |   352x416   |  P    |
-|    Resident Evil - Degeneration  |   240x320   |  P    |
-|    Splinter Cell: Rainbow 6 Vegas |   240x320   |  P    |
-|    Splinter Cell: Rainbow Six 3 |   240x320   |  P    |
-|   Shadowalker   |   240x320   |  P    |
-|    Skate.  |   352x416 |  P    |
-|    Special Crime Unit  |   240x320   |  P    |
-|    Stranded  |   240x320   |  P    |
-|    Stranded 2  |   240x320   |  P    |
-|    The Dark Knight  |   240x320   |  P    |
-|    The OC  |   240x320   |  P    |
-|    Total War Mobile  |   240x320   |  P    |
-|    Transformers  |   240x320   |  P    |
-|  Transformers Revenge of the Fallen    |   240x320   |  P    |
-|    Vans Skate & Slam  |   240x320   |  P    |
-|      |      |      |
+| Game Name | Midlet Version| Size(s) | Orientation |
+| :---         |     :---:      |     :---:      |    :---:      |
+|   1000 Words   |   1.0.0|240x320   |  P    |
+|   Air Strike 1944   |   1.0.0|240x320   |  P    |
+|    Ancient Empires II  | 1.0.2| 240x320   |  P    |
+|   And 1  Street Basketball  |  1.0.1| 240x320   |  P    |
+|    Brothers & Arms Earned in Blood  |1.0.0| 240x320   |  P    |
+|Command and Conquer|4.17.98|240x320|P|
+|God Of War|1.4.32|240x320|P|
+|   Hamster Mansion   |  1.0.1| 240x320   |  P    |
+|   Heroes Lore Wind of Soltia   | 0.0.2 | 240x320   |  P    |
+|Holy Wars|01.01.02|240x320|P|
+|    Icy Tower Me  | 2.1.3  |240x320   |  P    |
+|   Kasparov Chess   | -  |240x320   |  P    |
+|Jenga|0.1.2|240x320|P|
+|   Madagascar Escape 2 Africa   |1.0.2|   240x320   |  P    |
+|   MU Blood Empire |  1.0|   240x320   |  P    |
+|    Prince Of Persia Warrior Within  |  1.0.0<br>1.0.5| 240x320<br>352x416   |  P    |
+|    Resident Evil - Degeneration  | 1.0.0|  240x320   |  P    |
+|    Splinter Cell: Rainbow 6 Vegas | 1.0.0|  240x320   |  P    |
+|    Splinter Cell: Rainbow Six 3|1.0.1 |   240x320   |  P    |
+|   Shadowalker   | 1.0.3 | 240x320   |  P    |
+|    Skate.  |   1.42.98|352x416 |  P    |
+|    Special Crime Unit  | 1.0.2|  240x320   |  P    |
+|Spyro The Eternal Night|0.5.0|240x320|P|
+|    Stranded  |  1.0.1 |240x320   |  P    |
+|    Stranded 2  |  1.0.4 |240x320   |  P    |
+|The Chaos Engine|1.0.3|240x320|P|
+|The Chronicles of Narnia - Prince Caspian|1.0.2|240x320|P|
+|    The Dark Knight  |   -|240x320   |  P    |
+|    The OC  |1.0.0  | 240x320   |  P    |
+|    Total War Mobile  | -|  240x320   |  P    |
+|    Transformers  |  -| 240x320   |  P    |
+|  Transformers Revenge of the Fallen  | 1.0.1 |   240x320   |  P    |
+|    Vans Skate & Slam  |  1.0.2| 240x320   |  P    |
+|Watchmen|1.0.3|240x320|P|
+|      |      |      ||
 
 <a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Tested-Java-Games-(Touchscreen)">List of Tested Java Games (Touchscreen)</a><br>
 <a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Java-Games-with-glitches">List of Java Games w/ Glitches</a><br>
