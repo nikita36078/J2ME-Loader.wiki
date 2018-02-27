@@ -1,7 +1,3 @@
-<a name="Top" id="user-content-top"></a>
-	
-# **List of Java  Games w/ Glitch**
-
 <b>Nav:</b> [ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Not-Fixed</a> | <a href="#user-content-bot">Bottom</a> ]
 	
 >\-  List of buggy/unplayable games.
