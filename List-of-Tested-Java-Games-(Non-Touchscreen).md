@@ -18,7 +18,7 @@
 |   Heroes Lore Wind of Soltia   | 0.0.2 | 240x320   |  P    |
 |Holy Wars|01.01.02|240x320|P|
 |    Icy Tower Me  | 2.1.3  |240x320   |  P    |
-|   Kasparov Chess   | -  |240x320   |  P    |
+|   Kasparov Chess   | 1.0.1  |240x320   |  P    |
 |Jenga|0.1.2|240x320|P|
 |   Madagascar Escape 2 Africa   |1.0.2|   240x320   |  P    |
 |   MU Blood Empire |  1.0|   240x320   |  P    |
@@ -34,14 +34,14 @@
 |    Stranded 2  |  1.0.4 |240x320   |  P    |
 |The Chaos Engine|1.0.3|240x320|P|
 |The Chronicles of Narnia - Prince Caspian|1.0.2|240x320|P|
-|    The Dark Knight  |   -|240x320   |  P    |
+|    The Dark Knight  |   1.0.1|240x320   |  P    |
 |    The OC  |1.0.0  | 240x320   |  P    |
-|    Total War Mobile  | -|  240x320   |  P    |
-|    Transformers  |  -| 240x320   |  P    |
+|    Total War Mobile  | 1.0.2|  240x320   |  P    |
+|    Transformers  |  1.0.1| 240x320   |  P    |
 |  Transformers Revenge of the Fallen  | 1.0.1 |   240x320   |  P    |
 |    Vans Skate & Slam  |  1.0.2| 240x320   |  P    |
 |Watchmen|1.0.3|240x320|P|
-|      |      |      ||
+|      |      |      |      |
 
 <a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Tested-Java-Games-(Touchscreen)">List of Tested Java Games (Touchscreen)</a><br>
 <a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Java-Games-with-glitches">List of Java Games w/ Glitches</a><br>
