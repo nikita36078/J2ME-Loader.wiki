@@ -125,10 +125,10 @@
 |  Wrath of the Titans  | 640x360     |  L (AR)|
 |   Zombiewood | 640x360     |  L (AR)|
 
-Lis of Tested Java Games (Non-Touchscreen): #108
-List of Java Games w/ Glitch: #94
+<a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Tested-Java-Games-(Non-Touchscreen)">List of Tested Java Games (Non-Touchscreen)</a><br>
+<a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Java-Games-with-glitches">List of Java Games w/ Glitches</a><br>
 
 ## **Recommended Devices for Java Games Source:**
 >**\- Nokia 5800 Xpress Music** - 360x640/640x360  
 **\- Samsung GT-5230** - 240x400  
-**\- Nokia 6300, N73, N95** - 240x320
+**\- Nokia 6300, Nokia 5300, N73, N95** - 240x320
