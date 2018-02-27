@@ -71,6 +71,8 @@
 |  36. Gish  |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/140">#140</a> Hanging Problem.  | NT    |    -|   P | 
 | 37. Blades and Magic 3D   | <a href="https://github.com/nikita36078/J2ME-Loader/issues/138">#138</a>  Startup Error.  | NT   |  176x220<br>240x320  |  P  | 
 |  38. 3D Rolercoaster Rush Underground  |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/143">#143</a> Graphical Bug. |  T |   -|  P  | 
+|   39. 4x4 Extreme Offroad |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/155">#155</a> Graphical Bug   | T   |    360x640|  P  | 
+|   40. 4x4 Extreme Rally: World Tour |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/154">#154</a> Graphical Bug   | NT   |    240x320|  P  | 
 |    |    |    |    |    | 
 
 <a name="Bottom" id="user-content-bot"></a>
