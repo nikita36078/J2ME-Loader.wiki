@@ -7,7 +7,7 @@
 **Orientation:** Landscape \- **(L)**, Portrait \- **(P)**<br>
 **Screenshot:** <a href="#">▣</a> - Click to view.
 
-
+<br><br>
 <h2  id="user-content-f" align="center">Fixed</h2>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
