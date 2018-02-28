@@ -73,8 +73,20 @@
 |  35. 3D Rolercoaster Rush Underground  |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/143">#143</a> Graphical Bug. |  T |   -|  P  | 
 |   36. 4x4 Extreme Offroad |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/155">#155</a> Graphical Bug   | T   |    360x640|  P  | 
 |   37. 4x4 Extreme Rally: World Tour |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/154">#154</a> Graphical Bug   | NT   |    240x320|  P  | 
+|   38. Blood+ |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/166">#166</a> Game Crash  | T   |    480x800|  - | 
+|   39.  Crash Mutant Island|  <a href="https://github.com/nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x320|  P  | 
+|   40. Hummer, Jump anf Race |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/164">#164</a> Graphical Bug   | NT   |   320x240|L   | 
+|   41. Real Football 2018  |  <a href="https://github.com/nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  | 
+|   42. Devil May Cry 3D |  <a href="../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  | 
 |    |    |    |    |    | 
 
+**Sample Code:** <br>
+>Format: | # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
+
+(Copy & Paste)<br>
+`|1. Game|<a href="../nikita36078/J2ME-Loader/issues/162"/>#162</a> Startup Error|NT|240x320|P|`
+
+<br><br>
 <a name="Bottom" id="user-content-bot"></a>
 	
 <a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-Of-Tested-Java-Games-(Touchscreen)">List of Tested Java Games (Touchscreen)</a><br>
