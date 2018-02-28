@@ -7,7 +7,7 @@
 **Orientation:** Landscape \- **(L)**, Portrait \- **(P)**<br>
 **Screenshot:** <a href="#">▣</a> - Click to view.
 
-<br><br>
+<br>
 <h2  id="user-content-f" align="center">Fixed</h2>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
@@ -78,12 +78,13 @@
 |   40. Hummer, Jump anf Race |  <a href="/../nikita36078/J2ME-Loader/issues/164">#164</a> Graphical Bug   | NT   |   320x240|L   | 
 |   41. Real Football 2018  |  <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  | 
 |   42. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  | 
-|    |    |    |    |    | 
+<!-- Add Code Here -->
 
-**Sample Code:** <br>
->**Format:** <br>| # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
+<br>
 
-Add to the end of the table. (Copy & Paste)<br>
+## Sample Code:
+>**Format:**<br>&nbsp;&nbsp;| # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
+<br>Copy the code below and add to the end of the table.<br>
 `|1. Game|<a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error|NT|240x320|P|`
 
 <br><br><a name="Bottom" id="user-content-bot"></a>
