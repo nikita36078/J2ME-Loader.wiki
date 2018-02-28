@@ -84,7 +84,7 @@
 
 ## Sample Code:
 >**Format:**<br>&nbsp;&nbsp;| # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
-<br>Copy the code below and add to the end of the table.<br>
+<br>**Copy the code below and add to the end of the table.**<br>
 `|1. Game|<a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error|NT|240x320|P|`
 
 <br><br><a name="Bottom" id="user-content-bot"></a>
