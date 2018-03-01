@@ -1,3 +1,6 @@
+<!-- Don't modify this line until.... -->
+<!-- Edit only the Unfixed table -->
+<!-- Scroll down to the bottom and read the instruction -->
 <a name="Top" id="user-content-top"></a>
 
 |<a href="#user-content-f">Fixed</a>| <a href="#user-content-nf">Unfixed</a>| <a href="#user-content-bot">Bottom</a>|
@@ -5,10 +8,10 @@
 
 <br>	
 
-## List of Buggy/Unplayable Games.
+## List of Buggy/Unplayable Games
 
 <table>
-<td>
+<td >
 <b>Game Type:</b> Touchscreen - <b>(T)</b>, Non-Touchscreen - <b>(NT)</b>
 <br><b>Orientation:</b> Landscape - <b>(L)</b>, Portrait - <b>(P)</b>
 <br><b>Screenshot:</b> <a  href="#">▣</a> - Click to view.
@@ -37,7 +40,8 @@
 |  15. ~~Tower Bloxx Revolution~~ | <a href="/../nikita36078/J2ME-Loader/issues/123">#123</a> Graphical Bug.    |  T  |  360x640  |  P  | 
 |    16. ~~Bounce~~ |  <a href="/../nikita36078/J2ME-Loader/issues/129">#129</a> Graphical Bug.  | NT    |   128x128 |  P  | 
 |  17. ~~3D Crash Arena~~  |  <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a>  Arena becomes blank, FPS Drop.  |-   | -  | -  | 
-|    |    |    |     |    |  
+|    |    |    |     |    | 
+<!-- ... this line--> 
 <!-- Don't modify the table above -->
 
 <br><h2 id="user-content-nf"  align="center">UNFIXED</h2>
