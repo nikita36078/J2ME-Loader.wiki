@@ -83,9 +83,11 @@
 <br>
 
 ## Sample Code:
->**Format:**<br>&nbsp;&nbsp;| # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
-<br>**Copy the code below and add to the end of the table.**<br>
-`|1. Game|<a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error|NT|240x320|P|`
+>**Format:**<br>| # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
+<br>**To add not-fixed games just copy the code below and add it to the end of the table.**
+```
+|1. Devil May Cry 3D | <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error | NT | 240x320 | P |
+```
 
 <br><br><a name="Bottom" id="user-content-bot"></a>
 	
