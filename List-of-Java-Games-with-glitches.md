@@ -1,11 +1,19 @@
 <a name="Top" id="user-content-top"></a>
-<b>Nav:</b> [ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-bot">Bottom</a> ]
-	
->\-  List of buggy/unplayable games.
 
-**Game Type:** Touchscreen \- **(T)**, Non\-Touchscreen \- **(NT)**<br>
-**Orientation:** Landscape \- **(L)**, Portrait \- **(P)**<br>
-**Screenshot:** <a href="#">▣</a> - Click to view.
+|<a href="#user-content-f">Fixed</a>| <a href="#user-content-nf">Unfixed</a>| <a href="#user-content-bot">Bottom</a>|
+|---|---|---|
+
+<br>	
+
+## List of Buggy/Unplayable Games.
+
+<table>
+<td>
+<b>Game Type:</b> Touchscreen - <b>(T)</b>, Non-Touchscreen - <b>(NT)</b>
+<br><b>Orientation:</b> Landscape - <b>(L)</b>, Portrait - <b>(P)</b>
+<br><b>Screenshot:</b> <a  href="#">▣</a> - Click to view.
+</td>
+</table>
 
 <br>
 <h2  id="user-content-f" align="center">FIXED</h2>
@@ -30,9 +38,9 @@
 |    16. ~~Bounce~~ |  <a href="/../nikita36078/J2ME-Loader/issues/129">#129</a> Graphical Bug.  | NT    |   128x128 |  P  | 
 |  17. ~~3D Crash Arena~~  |  <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a>  Arena becomes blank, FPS Drop.  |-   | -  | -  | 
 |    |    |    |     |    |  
+<!-- Don't modify the table above -->
 
-
-<h2 id="user-content-nf"  align="center">UNFIXED</h2>
+<br><h2 id="user-content-nf"  align="center">UNFIXED</h2>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
@@ -78,10 +86,11 @@
 |   40. Hummer, Jump anf Race |  <a href="/../nikita36078/J2ME-Loader/issues/164">#164</a> Graphical Bug   | NT   |   320x240|L   | 
 |   41. Real Football 2018  |  <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  | 
 |   42. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  | 
-<!-- Add Code Here -->
 
-<br>
+<!-- ↑ Paste the code above this line ↑ -->
 
+<br><a name="Bottom" id="user-content-bot"></a>
+<!-- Don't modify the code below-->
 ## Sample Code:
 **Format:**<br>| # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
 <br><br> **To add unfixed games just copy the code below and paste it to the end of the table.**
@@ -89,9 +98,8 @@
 | 1. Devil May Cry 3D | <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error | NT | 240x320 | P |
 ```
 
-<br><br><a name="Bottom" id="user-content-bot"></a>
-	
-<a href="/../nikita36078/J2ME-Loader/wiki/List-Of-Tested-Java-Games-(Touchscreen)">List of Tested Java Games (Touchscreen)</a><br>
-<a href="/../nikita36078/J2ME-Loader/wiki/List-of-Tested-Java-Games-(Non-Touchscreen)">List of Tested Java Games (Non-Touchscreen)</a><br>
+<br><br>
 
-<b>Nav:</b> [ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-top">Top</a> ]
+| <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-top">Top</a> |
+|---|---|---|
+
