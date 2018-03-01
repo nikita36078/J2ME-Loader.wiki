@@ -1,5 +1,5 @@
 <a name="Top" id="user-content-top"></a>
-<b>Nav:</b> [ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Not-Fixed</a> | <a href="#user-content-bot">Bottom</a> ]
+<b>Nav:</b> [ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-bot">Bottom</a> ]
 	
 >\-  List of buggy/unplayable games.
 
@@ -8,7 +8,7 @@
 **Screenshot:** <a href="#">▣</a> - Click to view.
 
 <br>
-<h2  id="user-content-f" align="center">Fixed</h2>
+<h2  id="user-content-f" align="center">FIXED</h2>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
@@ -32,7 +32,7 @@
 |    |    |    |     |    |  
 
 
-<h2 id="user-content-nf"  align="center">Not-Fixed</h2>
+<h2 id="user-content-nf"  align="center">UNFIXED</h2>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
@@ -84,7 +84,7 @@
 
 ## Sample Code:
 >**Format:**<br>| # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
-<br>**To add not-fixed games just copy the code below and add it to the end of the table.**
+<br>**To add unfixed games just copy the code below and paste it to the end of the table.**
 ```
 |1. Devil May Cry 3D | <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error | NT | 240x320 | P |
 ```
@@ -94,4 +94,4 @@
 <a href="/../nikita36078/J2ME-Loader/wiki/List-Of-Tested-Java-Games-(Touchscreen)">List of Tested Java Games (Touchscreen)</a><br>
 <a href="/../nikita36078/J2ME-Loader/wiki/List-of-Tested-Java-Games-(Non-Touchscreen)">List of Tested Java Games (Non-Touchscreen)</a><br>
 
-<b>Nav:</b> [ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Not-Fixed</a> | <a href="#user-content-top">Top</a> ]
+<b>Nav:</b> [ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-top">Top</a> ]
