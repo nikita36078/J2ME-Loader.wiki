@@ -20,7 +20,7 @@
 
 <br>
 
-<details><summary>Fixed Games (Collapse)</summary><h2  id="user-content-f" align="center"><summary>FIXED</summary></h2><p>
+<details><summary>Fixed Games (Collapse)</summary><h2  id="user-content-f" align="center"><summary>Fixed</summary></h2><p>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
@@ -56,7 +56,7 @@
 <!-- End of Fixed table-->
 <!-- End of Fixed table-->
 
-<details><summary>Unfixed Games (Collapse)</summary><h2 id="user-content-nf"  align="center"><summary>UNFIXED<summary></h2><p>
+<details><summary>Unfixed Games (Collapse)</summary><h2 id="user-content-nf"  align="center"><summary>Unfixed<summary></h2><p>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
