@@ -30,12 +30,12 @@
 |5. ~~Splinter Cell Conviction~~   | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image. [▣](https://user-images.githubusercontent.com/22563129/36175011-0fcba2e8-1149-11e8-9cbd-7f50f246ccce.png)| T  |   480x800 |  L | 
 |6. ~~Warcraft 3 RUS~~ |  <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a>   | NT | 240x320  | P  |     
 |  7. ~~MU Blood Empire~~ |  Graphical Bug when moving diagonally. [▣](https://user-images.githubusercontent.com/36059629/36263287-d981adba-12a4-11e8-931b-6d4e7f077766.jpg) | NT   |  240x320  | P   | 
-|  8. ~~Holy Wars~~  | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip barrel. [▣](https://user-images.githubusercontent.com/36059629/36313372-468ddd12-136c-11e8-879f-219d727f3b2b.jpg)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36335970-d76b1834-13be-11e8-93bf-a019aacb878d.png)| NT   |240x320    | P   | 
-|  9. ~~God of War~~ |  <a href="/../nikita36078/J2ME-Loader/issues/119">#119</a>, <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip image, Slow FPS(Recommended Midlet Version for fast fps: 1.4.32) [▣](https://user-images.githubusercontent.com/36059629/36336358-05be2494-13c2-11e8-9fc7-28f147e0ba5e.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36336405-6ee1589c-13c2-11e8-8939-47027316b45a.png)|NT    | 240x320  | P   |  
+|  8. ~~Holy Wars~~  | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Graphical Bug. | NT   |240x320    | P   | 
+|  9. ~~God of War~~ |  <a href="/../nikita36078/J2ME-Loader/issues/119">#119</a>, <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip image, Slow FPS<br>(Recommended Midlet Version for fast fps: 1.4.32)|NT    | 240x320  | P   |  
 |  10. ~~Dragon Island~~  |  <a href="/../nikita36078/J2ME-Loader/issues/110">#110</a>  Graphical Bug: Invisible Status. [▣](https://user-images.githubusercontent.com/22563129/36336448-cd22a5d2-13c2-11e8-9542-874c0a6a9538.png)| NT   | 240x320   |  P  | 
 |  11. ~~Tower Bloxx 3D~~  |   <a href="/../nikita36078/J2ME-Loader/issues/120">#120</a>  Texture Problem. | NT   |  240x320  |    P|  
 |12. ~~Spore Origins~~|WhiteScreen only|T|640x360|L|
-|13. ~~Narnia 3~~| v1.1.0: Game will crash while in loading screen. (Recommended Midlet Version: v1.0.7  for SATIO/Vivaz)  |T|640x360|L|
+|13. ~~Narnia 3~~| v1.1.0: Game will crash while in loading screen. <br>(Recommended Midlet Version: v1.0.7  for SATIO/Vivaz)  |T|640x360|L|
 |  14. ~~Galaxy on Fire 3D & Galaxy on Fire 2 3D~~ |    Menu Screen Flicker (Enable Immediate Processing)| NT   |240x320    | P   |
 |  15. ~~Tower Bloxx Revolution~~ | <a href="/../nikita36078/J2ME-Loader/issues/123">#123</a> Graphical Bug.    |  T  |  360x640  |  P  | 
 |    16. ~~Bounce~~ |  <a href="/../nikita36078/J2ME-Loader/issues/129">#129</a> Graphical Bug.  | NT    |   128x128 |  P  | 
@@ -76,7 +76,7 @@
 |   16. Extreme Air Snowboarding 3D | Graphical Bug. [▣](https://user-images.githubusercontent.com/36059629/36297642-d138ea4e-132e-11e8-8b37-3d5dad801250.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36297713-4964e518-132f-11e8-83bd-23c7ded52b2a.png)|  NT  | 240x320   |  P |   
 |   17. Heroes of War Sandstorm | Graphical Bug, Flickering Issue. [▣](https://user-images.githubusercontent.com/36059629/36269572-68962328-12b4-11e8-9fe5-809c75d50814.png) |  NT | 240x320  | P   |  
 |  18. Eon the Dragon 2|  Stuck at loading screen. [▣](https://user-images.githubusercontent.com/36059629/36269840-335ae166-12b5-11e8-8210-c3ca5d1b5e44.png)|  NT | 240x320   |P    |  
-|   19. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a> Battleground Image Background Bug. [▣](https://user-images.githubusercontent.com/36059629/36289702-6250494c-12fc-11e8-8f1b-09a45ed2c34a.jpg)<br/> Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36289782-e20f9372-12fc-11e8-9561-11f10bfe7ce2.png) | NT   |   240x320 |   P|  
+|   19. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/180">#180</a> Graphical Bug. | NT   |   240x320 |   P|  
 |   20. Kamikaze 2: Way of Ninja |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
 |  21. Silent Hill 1<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  |    
 |   22. Guitar Hero 5 | <a href="/../nikita36078/J2ME-Loader/issues/118">#118</a> Slow Fps | T   |   360x640|  -  |      
