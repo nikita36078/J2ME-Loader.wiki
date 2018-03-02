@@ -3,7 +3,7 @@
 <!-- Don't modify this line until.... ↓ -->
 <a name="Top" id="user-content-top"></a>
 
-|<a href="#user-content-f">Fixed</a>| <a href="#user-content-nf">Unfixed</a>| <a href="#user-content-bot">Bottom</a>|
+|<a  href="#user-content-f">Fixed</a>| <a href="#user-content-nf">Unfixed</a>| <a href="#user-content-bot">Bottom</a>|
 |---|---|---|
 
 <br>	
@@ -19,7 +19,8 @@
 </table>
 
 <br>
-<h2  id="user-content-f" align="center">FIXED</h2>
+
+<details><summary>Fixed Games (Collapse)</summary><h2  id="user-content-f" align="center"><summary>FIXED</summary></h2><p>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
@@ -48,13 +49,14 @@
  | 23. ~~Pico Browser~~  | <a href="/../nikita36078/J2ME-Loader/issues/172">#172</a> Startup Error. |   NT |  240x320  |   P | 
 |   24.  ~~Crash Mutant Island~~|  <a href="/../nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x320|  P  |
 |    |    |    |     |    | 
+</p><br/></details>
 <!-- ...↑ this line--> 
 <!-- Don't modify the code above -->
 <!-- End of Fixed table-->
 <!-- End of Fixed table-->
 <!-- End of Fixed table-->
 
-<br><h2 id="user-content-nf"  align="center">UNFIXED</h2>
+<details><summary>Unfixed Games (Collapse)</summary><h2 id="user-content-nf"  align="center"><summary>UNFIXED<summary></h2><p>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
@@ -98,12 +100,16 @@
  
 
 <!-- ↑ Paste the code above this line ↑ -->
+</p><br/></details>
 
-<br><a name="Bottom" id="user-content-bot"></a>
+<br/><a name="Bottom" id="user-content-bot"></a>
 <!-- Don't modify the code below-->
-## Sample Code:
+
+***
+
+\- If you want to add games to the list, copy the ff code below and paste it to the end of the table.<br>
 **Format:**<br>| # Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
-<br><br> **To add unfixed games just copy the code below and paste it to the end of the table.**
+<br> **Code.**
 ```
 | 1. Devil May Cry 3D | <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error | NT | 240x320 | P |
 ```
@@ -112,4 +118,3 @@
 
 | <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-top">Top</a> |
 |---|---|---|
-
