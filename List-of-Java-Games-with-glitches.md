@@ -1,6 +1,6 @@
-<!-- Don't modify this line until.... -->
 <!-- Edit only the Unfixed table -->
 <!-- Scroll down to the bottom and read the instruction -->
+<!-- Don't modify this line until.... ↓ -->
 <a name="Top" id="user-content-top"></a>
 
 |<a href="#user-content-f">Fixed</a>| <a href="#user-content-nf">Unfixed</a>| <a href="#user-content-bot">Bottom</a>|
@@ -33,16 +33,19 @@
 |  8. ~~Holy Wars~~  | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip barrel. [▣](https://user-images.githubusercontent.com/36059629/36313372-468ddd12-136c-11e8-879f-219d727f3b2b.jpg)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36335970-d76b1834-13be-11e8-93bf-a019aacb878d.png)| NT   |240x320    | P   | 
 |  9. ~~God of War~~ |  <a href="/../nikita36078/J2ME-Loader/issues/119">#119</a>, <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip image, Slow FPS(Recommended Midlet Version for fast fps: 1.4.32) [▣](https://user-images.githubusercontent.com/36059629/36336358-05be2494-13c2-11e8-9fc7-28f147e0ba5e.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36336405-6ee1589c-13c2-11e8-8939-47027316b45a.png)|NT    | 240x320  | P   |  
 |  10. ~~Dragon Island~~  |  <a href="/../nikita36078/J2ME-Loader/issues/110">#110</a>  Graphical Bug: Invisible Status. [▣](https://user-images.githubusercontent.com/22563129/36336448-cd22a5d2-13c2-11e8-9542-874c0a6a9538.png)| NT   | 240x320   |  P  | 
-|  11. ~~Tower Bloxx 3D~~  |   <a href="/../nikita36078/J2ME-Loader/issues/120">#120</a>  Texture Problem. | NT   |  240x320  |    P|   
+|  11. ~~Tower Bloxx 3D~~  |   <a href="/../nikita36078/J2ME-Loader/issues/120">#120</a>  Texture Problem. | NT   |  240x320  |    P|  
 |12. ~~Spore Origins~~|WhiteScreen only|T|640x360|L|
 |13. ~~Narnia 3~~| v1.1.0: Game will crash while in loading screen. (Recommended Midlet Version: v1.0.7  for SATIO/Vivaz)  |T|640x360|L|
 |  14. ~~Galaxy on Fire 3D & Galaxy on Fire 2 3D~~ |    Menu Screen Flicker (Enable Immediate Processing)| NT   |240x320    | P   |
 |  15. ~~Tower Bloxx Revolution~~ | <a href="/../nikita36078/J2ME-Loader/issues/123">#123</a> Graphical Bug.    |  T  |  360x640  |  P  | 
 |    16. ~~Bounce~~ |  <a href="/../nikita36078/J2ME-Loader/issues/129">#129</a> Graphical Bug.  | NT    |   128x128 |  P  | 
 |  17. ~~3D Crash Arena~~  |  <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a>  Arena becomes blank, FPS Drop.  |-   | -  | -  | 
+| 18. ~~Rally 3D~~   |  <a href="/../nikita36078/J2ME-Loader/issues/117">#117</a> Graphical Bug., Audio Bug | NT   |  240x320  |  P  |
+|  19. ~~Gish~~  |  <a href="/../nikita36078/J2ME-Loader/issues/140">#140</a> Hanging Problem.  | NT    |    -|   P | 
+ | 20. ~~Angry Birds~~  | <a href="/../nikita36078/J2ME-Loader/issues/144">#144</a> Sound Issue. |   NT |  240x320  |   P | 
 |    |    |    |     |    | 
-<!-- ... this line--> 
-<!-- Don't modify the table above -->
+<!-- ...↑ this line--> 
+<!-- Don't modify the code above -->
 
 <br><h2 id="user-content-nf"  align="center">UNFIXED</h2>
 
@@ -63,33 +66,30 @@
 |  13. Diamond Rush  |  <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a>  Blank Screen, <a href="/../nikita36078/J2ME-Loader/issues/125">#125</a>  Error Startup (OS 5.0 - 6.0.1). | -  | All Screen Version | - |
 |   14. Tony Hawk Vert |  Graphical Bug, Flickering Issue. [▣](https://user-images.githubusercontent.com/36059629/36258798-039dc484-1297-11e8-9686-3c0203dc04a9.png)|  T  |  640x360 | L   |
 |   15. Ice Age 2 - Arctic Slide | Game Crash. [▣](https://user-images.githubusercontent.com/36059629/36262196-b34296ee-12a1-11e8-9402-9bf95f323458.jpg) |  NT | 240x320   |  P | 
- | 16. Angry Birds, Rally 3D  | <a href="/../nikita36078/J2ME-Loader/issues/144">#144</a> Sound Issue. |   NT |  240x320  |   P | 
-|   17. Extreme Air Snowboarding 3D | Graphical Bug. [▣](https://user-images.githubusercontent.com/36059629/36297642-d138ea4e-132e-11e8-8b37-3d5dad801250.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36297713-4964e518-132f-11e8-83bd-23c7ded52b2a.png)|  NT  | 240x320   |  P |   
-|   18. Heroes of War Sandstorm | Graphical Bug, Flickering Issue. [▣](https://user-images.githubusercontent.com/36059629/36269572-68962328-12b4-11e8-9fe5-809c75d50814.png) |  NT | 240x320  | P   |  
-|  19. Eon the Dragon 2|  Stuck at loading screen. [▣](https://user-images.githubusercontent.com/36059629/36269840-335ae166-12b5-11e8-8210-c3ca5d1b5e44.png)|  NT | 240x320   |P    |  
-|   20. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a> Battleground Image Background Bug. [▣](https://user-images.githubusercontent.com/36059629/36289702-6250494c-12fc-11e8-8f1b-09a45ed2c34a.jpg)<br/> Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36289782-e20f9372-12fc-11e8-9561-11f10bfe7ce2.png) | NT   |   240x320 |   P|  
-|   21. Kamikaze 2: Way of Ninja |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |  
-|  22. Silent Hill 1<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  |    
-| 23. Rally 3D   |  <a href="/../nikita36078/J2ME-Loader/issues/117">#117</a> Graphical Bug. | NT   |  240x320  |  P  |
-|   24. Guitar Hero 5 | <a href="/../nikita36078/J2ME-Loader/issues/118">#118</a> Slow Fps | T   |   360x640|  -  |      
-|  25. WWE 2010  | <a href="/../nikita36078/J2ME-Loader/issues/122">#122</a> Graphical Bug.  | -   |   - |   -|  
-| 26. Crash Bandicoot 2D| <a href="/../nikita36078/J2ME-Loader/issues/133">#133</a> Graphical Bug.| NT| -|P |
-|  27. Crash Racing |  <a href="/../nikita36078/J2ME-Loader/issues/132">#132</a> Hanging Issue. | NT   |  176x220  |  P  | 
-|   28. Crash Twinsanity 2D | <a href="/../nikita36078/J2ME-Loader/issues/131">#131</a> Startup Error.   |   NT |  176x208  |   P | 
-|   29. Crash Nitro Kart 1 | <a href="/../nikita36078/J2ME-Loader/issues/130">#130</a> Startup Error. |    NT|  128x128  |   P | 
-|   30. Tomb Raider Legend Tokyo | <a href="/../nikita36078/J2ME-Loader/issues/127">#127</a> Graphical Bug   | NT   |   240x320  | P   | 
-|  31. Prince of Persia Classic | <a href="/../nikita36078/J2ME-Loader/issues/137">#137</a> Graphical Bug   |NT    |240x320    | P   | 
-|  32. Gangstar Crime City  |  <a href="/../nikita36078/J2ME-Loader/issues/141">#141</a> Error in Controls.  |   NT | 240x320   | P   | 
-|  33. Gish  |  <a href="/../nikita36078/J2ME-Loader/issues/140">#140</a> Hanging Problem.  | NT    |    -|   P | 
-| 34. Blades and Magic 3D   | <a href="/../nikita36078/J2ME-Loader/issues/138">#138</a>  Startup Error.  | NT   |  176x220<br>240x320  |  P  | 
-|  35. 3D Rolercoaster Rush Underground  |  <a href="/../nikita36078/J2ME-Loader/issues/143">#143</a> Graphical Bug. |  T |   -|  P  | 
-|   36. 4x4 Extreme Offroad |  <a href="/../nikita36078/J2ME-Loader/issues/155">#155</a> Graphical Bug   | T   |    360x640|  P  | 
-|   37. 4x4 Extreme Rally: World Tour |  <a href="/../nikita36078/J2ME-Loader/issues/154">#154</a> Graphical Bug   | NT   |    240x320|  P  | 
-|   38. Blood+ |  <a href="/../nikita36078/J2ME-Loader/issues/166">#166</a> Game Crash  | T   |    480x800|  - | 
-|   39.  Crash Mutant Island|  <a href="/../nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x320|  P  | 
-|   40. Hummer, Jump anf Race |  <a href="/../nikita36078/J2ME-Loader/issues/164">#164</a> Graphical Bug   | NT   |   320x240|L   | 
-|   41. Real Football 2018  |  <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  | 
-|   42. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  | 
+|   16. Extreme Air Snowboarding 3D | Graphical Bug. [▣](https://user-images.githubusercontent.com/36059629/36297642-d138ea4e-132e-11e8-8b37-3d5dad801250.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36297713-4964e518-132f-11e8-83bd-23c7ded52b2a.png)|  NT  | 240x320   |  P |   
+|   17. Heroes of War Sandstorm | Graphical Bug, Flickering Issue. [▣](https://user-images.githubusercontent.com/36059629/36269572-68962328-12b4-11e8-9fe5-809c75d50814.png) |  NT | 240x320  | P   |  
+|  18. Eon the Dragon 2|  Stuck at loading screen. [▣](https://user-images.githubusercontent.com/36059629/36269840-335ae166-12b5-11e8-8210-c3ca5d1b5e44.png)|  NT | 240x320   |P    |  
+|   19. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a> Battleground Image Background Bug. [▣](https://user-images.githubusercontent.com/36059629/36289702-6250494c-12fc-11e8-8f1b-09a45ed2c34a.jpg)<br/> Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36289782-e20f9372-12fc-11e8-9561-11f10bfe7ce2.png) | NT   |   240x320 |   P|  
+|   20. Kamikaze 2: Way of Ninja |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |  
+|  21. Silent Hill 1<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  |    
+|   22. Guitar Hero 5 | <a href="/../nikita36078/J2ME-Loader/issues/118">#118</a> Slow Fps | T   |   360x640|  -  |      
+|  23. WWE 2010  | <a href="/../nikita36078/J2ME-Loader/issues/122">#122</a> Graphical Bug.  | -   |   - |   -|  
+| 24. Crash Bandicoot 2D| <a href="/../nikita36078/J2ME-Loader/issues/133">#133</a> Graphical Bug.| NT| -|P |
+|  25. Crash Racing |  <a href="/../nikita36078/J2ME-Loader/issues/132">#132</a> Hanging Issue. | NT   |  176x220  |  P  | 
+|   26. Crash Twinsanity 2D | <a href="/../nikita36078/J2ME-Loader/issues/131">#131</a> Startup Error.   |   NT |  176x208  |   P | 
+|   27. Crash Nitro Kart 1 | <a href="/../nikita36078/J2ME-Loader/issues/130">#130</a> Startup Error. |    NT|  128x128  |   P | 
+|   28. Tomb Raider Legend Tokyo | <a href="/../nikita36078/J2ME-Loader/issues/127">#127</a> Graphical Bug   | NT   |   240x320  | P   | 
+|  29. Prince of Persia Classic | <a href="/../nikita36078/J2ME-Loader/issues/137">#137</a> Graphical Bug   |NT    |240x320    | P   | 
+|  30. Gangstar Crime City  |  <a href="/../nikita36078/J2ME-Loader/issues/141">#141</a> Error in Controls.  |   NT | 240x320   | P   | 
+| 31. Blades and Magic 3D   | <a href="/../nikita36078/J2ME-Loader/issues/138">#138</a>  Startup Error.  | NT   |  176x220<br>240x320  |  P  | 
+|  32. 3D Rolercoaster Rush Underground  |  <a href="/../nikita36078/J2ME-Loader/issues/143">#143</a> Graphical Bug. |  T |   -|  P  | 
+|   33. 4x4 Extreme Offroad |  <a href="/../nikita36078/J2ME-Loader/issues/155">#155</a> Graphical Bug   | T   |    360x640|  P  | 
+|   34. 4x4 Extreme Rally: World Tour |  <a href="/../nikita36078/J2ME-Loader/issues/154">#154</a> Graphical Bug   | NT   |    240x320|  P  | 
+|   35. Blood+ |  <a href="/../nikita36078/J2ME-Loader/issues/166">#166</a> Game Crash  | T   |    480x800|  - | 
+|   36.  Crash Mutant Island|  <a href="/../nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x320|  P  | 
+|   37. Hummer, Jump anf Race |  <a href="/../nikita36078/J2ME-Loader/issues/164">#164</a> Graphical Bug   | NT   |   320x240|L   | 
+|   38. Real Football 2018  |  <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  | 
+|   39. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  | 
 
 <!-- ↑ Paste the code above this line ↑ -->
 
