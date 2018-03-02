@@ -27,7 +27,7 @@
 |2. ~~Miami Nights 2~~|Graphical Bug:<br/>\- The title screen's image is not full. [▣](https://user-images.githubusercontent.com/36059629/35887627-e13a58f8-0bcf-11e8-8627-60685d770cc7.jpg)<br/>\- Tried to fix by activating buffered clearing, the title screen's image was fixed but the game's background becomes black and it flickers when touched. [▣](https://user-images.githubusercontent.com/36059629/35888064-63425e4e-0bd1-11e8-8359-d78ba0268005.jpg)|T|640x360|L| 
 |3. ~~My Life in New York and World at Arms~~&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;  | Graphical Bug: Arrow buttons.<br/>My Life in New York: [▣](https://user-images.githubusercontent.com/36059629/35889126-382b63f0-0bd5-11e8-8f26-b1f823d61adf.jpg)<br/> World at Arms [▣](https://user-images.githubusercontent.com/36059629/35845251-8dcaa28c-0b4c-11e8-98cd-c3f4b90d64c1.jpg)<br/>World at War via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/35848059-99a60ae6-0b57-11e8-8baa-ce23280ac2f9.png)|T|640x360|L| 
 |4. ~~Splinter Cell~~ | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image.  | NT   | 176x208  | P  |  
-|5. ~~Splinter Cell Conviction~~   | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image. [▣](https://user-images.githubusercontent.com/22563129/36175011-0fcba2e8-1149-11e8-9cbd-7f50f246ccce.png)| T  |   480x800 |  L |  
+|5. ~~Splinter Cell Conviction~~   | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image. [▣](https://user-images.githubusercontent.com/22563129/36175011-0fcba2e8-1149-11e8-9cbd-7f50f246ccce.png)| T  |   480x800 |  L | 
 |6. ~~Warcraft 3 RUS~~ |  <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a>   | NT | 240x320  | P  |     
 |  7. ~~MU Blood Empire~~ |  Graphical Bug when moving diagonally. [▣](https://user-images.githubusercontent.com/36059629/36263287-d981adba-12a4-11e8-931b-6d4e7f077766.jpg) | NT   |  240x320  | P   | 
 |  8. ~~Holy Wars~~  | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip barrel. [▣](https://user-images.githubusercontent.com/36059629/36313372-468ddd12-136c-11e8-879f-219d727f3b2b.jpg)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36335970-d76b1834-13be-11e8-93bf-a019aacb878d.png)| NT   |240x320    | P   | 
@@ -43,9 +43,15 @@
 | 18. ~~Rally 3D~~   |  <a href="/../nikita36078/J2ME-Loader/issues/117">#117</a> Graphical Bug., Audio Bug | NT   |  240x320  |  P  |
 |  19. ~~Gish~~  |  <a href="/../nikita36078/J2ME-Loader/issues/140">#140</a> Hanging Problem.  | NT    |    -|   P | 
  | 20. ~~Angry Birds~~  | <a href="/../nikita36078/J2ME-Loader/issues/144">#144</a> Sound Issue. |   NT |  240x320  |   P | 
+ | 21. ~~The Darkest Fear~~  | <a href="/../nikita36078/J2ME-Loader/issues/161">#161</a> Sound Issue. |   NT |  240x320  |   P | 
+|   22. ~~Doom 2 RPG~~ |  <a href="/../nikita36078/J2ME-Loader/issues/145">#145</a> Graphical Bug.  |  NT  |  - | P   | 
+ | 23. ~~Pico Browser~~  | <a href="/../nikita36078/J2ME-Loader/issues/172">#172</a> Startup Error. |   NT |  240x320  |   P | 
 |    |    |    |     |    | 
 <!-- ...↑ this line--> 
 <!-- Don't modify the code above -->
+<!-- End of Fixed table-->
+<!-- End of Fixed table-->
+<!-- End of Fixed table-->
 
 <br><h2 id="user-content-nf"  align="center">UNFIXED</h2>
 
@@ -54,7 +60,7 @@
 |1. Gangstar 3: Miami Vindication & Gangstar Rio: City of Saints|  Graphical Bug: <br/>Games are totally playable but the shadows are square instead of circle. [▣](https://user-images.githubusercontent.com/36059629/36123035-661476de-1086-11e8-90fe-f0038ae51de9.jpg)| T | 640x360 | L  | 
 |2. Icy Tower Jump|Graphical Bug: Invisible blocks and character. [▣](https://user-images.githubusercontent.com/36059629/36263798-f8b02620-12a5-11e8-9119-dbbd7b5ceb65.jpg) |T|360x640|P|
 |3. Midnight Bowling 3| Invisible pins and bowling ball. [▣](https://user-images.githubusercontent.com/36059629/35844677-a1c5380e-0b49-11e8-9dec-9ff83e91afd9.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36083692-3a8a8206-0ff0-11e8-8bfa-c8ae57a26b81.png)|T|360x640|P|
-|   4. Doom 2 RPG |  <a href="/../nikita36078/J2ME-Loader/issues/145">#145</a> Graphical Bug.  |  NT  |  - | P   | 
+|   4. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  |
 |5. Real Football 2014-17| Can't be converted, j2me loader will crash while converting|T|640x360|L|
 |6. Shrek Forever After|Laggy/Slow FPS even if filter is disabled.|T|360x640|L|
 |7. Crazy Penguin, Johny Bravo & How to Train Your Dragon|<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering Issue, Stuck|T|-|-|
@@ -70,7 +76,7 @@
 |   17. Heroes of War Sandstorm | Graphical Bug, Flickering Issue. [▣](https://user-images.githubusercontent.com/36059629/36269572-68962328-12b4-11e8-9fe5-809c75d50814.png) |  NT | 240x320  | P   |  
 |  18. Eon the Dragon 2|  Stuck at loading screen. [▣](https://user-images.githubusercontent.com/36059629/36269840-335ae166-12b5-11e8-8210-c3ca5d1b5e44.png)|  NT | 240x320   |P    |  
 |   19. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a> Battleground Image Background Bug. [▣](https://user-images.githubusercontent.com/36059629/36289702-6250494c-12fc-11e8-8f1b-09a45ed2c34a.jpg)<br/> Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36289782-e20f9372-12fc-11e8-9561-11f10bfe7ce2.png) | NT   |   240x320 |   P|  
-|   20. Kamikaze 2: Way of Ninja |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |  
+|   20. Kamikaze 2: Way of Ninja |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
 |  21. Silent Hill 1<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  |    
 |   22. Guitar Hero 5 | <a href="/../nikita36078/J2ME-Loader/issues/118">#118</a> Slow Fps | T   |   360x640|  -  |      
 |  23. WWE 2010  | <a href="/../nikita36078/J2ME-Loader/issues/122">#122</a> Graphical Bug.  | -   |   - |   -|  
@@ -89,7 +95,7 @@
 |   36.  Crash Mutant Island|  <a href="/../nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x320|  P  | 
 |   37. Hummer, Jump anf Race |  <a href="/../nikita36078/J2ME-Loader/issues/164">#164</a> Graphical Bug   | NT   |   320x240|L   | 
 |   38. Real Football 2018  |  <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  | 
-|   39. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  | 
+ 
 
 <!-- ↑ Paste the code above this line ↑ -->
 
