@@ -46,7 +46,6 @@
  | 21. ~~The Darkest Fear~~  | <a href="/../nikita36078/J2ME-Loader/issues/161">#161</a> Sound Issue. |   NT |  240x320  |   P | 
 |   22. ~~Doom 2 RPG~~ |  <a href="/../nikita36078/J2ME-Loader/issues/145">#145</a> Graphical Bug.  |  NT  |  - | P   | 
  | 23. ~~Pico Browser~~  | <a href="/../nikita36078/J2ME-Loader/issues/172">#172</a> Startup Error. |   NT |  240x320  |   P | 
-|   24.  ~~Crash Mutant Island~~|  <a href="/../nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x320|  P  |
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
@@ -96,7 +95,7 @@
 |   35. Blood+ |  <a href="/../nikita36078/J2ME-Loader/issues/166">#166</a> Game Crash  | T   |    480x800|  - |  
 |   36. Hummer, Jump anf Race |  <a href="/../nikita36078/J2ME-Loader/issues/164">#164</a> Graphical Bug   | NT   |   320x240|L   | 
 |   37. Real Football 2018  |  <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  | 
- 
+ |   38. Crash Mutant Island|  <a href="/../nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x400, 480x800|  P  |
 
 <!-- ↑ Paste the code above this line ↑ -->
 </p><br/></details>
