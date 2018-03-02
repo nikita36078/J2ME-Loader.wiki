@@ -3,10 +3,9 @@
 <!-- Don't modify this line until.... ↓ -->
 <a name="Top" id="user-content-top"></a>
 
-|<a  href="#user-content-f">Fixed</a>| <a href="#user-content-nf">Unfixed</a>| <a href="#user-content-bot">Bottom</a>|
-|---|---|---|
-
-<br>	
+<p align="right">
+[ <a  href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-bot">Bottom</a> ]
+</p>
 
 ## List of Buggy/Unplayable Games
 
@@ -116,5 +115,5 @@
 
 <br><br>
 
-| <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-top">Top</a> |
-|---|---|---|
+<p align="right">[ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-top">Top</a> ]
+</p>
