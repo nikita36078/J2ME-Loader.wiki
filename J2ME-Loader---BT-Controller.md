@@ -9,7 +9,8 @@
 - J2ME Loader (Java J2ME Emulator)
 - Java Games [.jar/.jad] (Non-Touchscreen)
 - Bt Controller 
-- BT Controller Editor (For creating/editing keyboard controls. Supports Keymapping)
+- BT Controller Editor (For creating/editing keyboard controls.
+ Supports Keymapping)
 ```
 
 **Bt Controller Keyboard Controls for J2ME Loader:**<br>
@@ -17,7 +18,7 @@ After downloading BT Controller and BT Controller Editor download your desired k
 <details><summary><b>Keyboard</b></summary><p>
 
 ```(based on Heroes Lore Zero)```
-<img height="300" width="176" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
+<br><img height="300" width="176" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
 </p></details>
 - <a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=j2me_full">Fullscreen</a> (Good for smallscreen devices such as Samsung Galaxy Y)<br>
 <img height="128" width="200" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520171166&imagefilename=j2me_full.png"/><br><br>
