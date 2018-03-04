@@ -13,7 +13,7 @@
  Supports Keymapping)
 ```
 
-**Bt Controller Keyboard Controls for J2ME Loader:**<br>
+**BT Controller Keyboard Controls for J2ME Loader:**<br>
 After downloading BT Controller and BT Controller Editor download your desired keyboard below. 
 <details><summary><b>Keyboard</b></summary><p>
 
