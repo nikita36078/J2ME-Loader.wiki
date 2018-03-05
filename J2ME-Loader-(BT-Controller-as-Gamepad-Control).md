@@ -25,8 +25,10 @@ After downloading BT Controller and BT Controller Editor download your desired k
 - <a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=j2me_medium">Medium</a> (For Widescreen)<br>
 <img height="128" width="200" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520179672&imagefilename=j2me_medium.png"/><br><br>
 - <a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=j2me_small">Small</a> (For Widescreen)<br>
-<img height="128" width="200" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520174292&imagefilename=j2me_small.png"/><br>
-<br><b>Download:</b> <a href="https://sfile.mobi/H4BeRJDRE47">Zip</a> (extract "btcontroller" folder to sdcard)
+<img height="128" width="200" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520174292&imagefilename=j2me_small.png"/><br><br>
+- <a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=j2me_portrait">Portrait</a><br>
+<img height="128" width="200" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520218365&imagefilename=j2me_portrait.png"/><br>
+<br><b>Download:</b> <a href="https://sfile.mobi/1wHhWfnp9KK7">Zip</a> (extract "btcontroller" folder to sdcard)
 <br><br>
 
 
