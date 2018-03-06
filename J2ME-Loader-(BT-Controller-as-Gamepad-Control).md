@@ -20,6 +20,7 @@ After downloading BT Controller and BT Controller Editor download your desired k
 ```(based on Heroes Lore Zero)```
 <br><img height="300" width="176" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
 </p></details>
+Download the zip file if error occurs when accessing the download link through bt controller.<br>
 - <a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=j2me_loader1">Full Keyboard</a> (Recommended) | Download: <a href="https://sfile.mobi/1S0LKsoDosg7">Zip</a> <br>
 <img height="128" width="200" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520328632&imagefilename=j2me_loader1.png"/><br><br>
 
