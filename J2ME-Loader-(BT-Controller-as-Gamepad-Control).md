@@ -20,7 +20,7 @@ After downloading BT Controller and BT Controller Editor download your desired k
 ```(based on Heroes Lore Zero)```
 <br><img height="300" width="176" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
 </p></details>
-- <a href="https://sfile.mobi/xAO5V00Kd27">Downloaf Keyboard</a> ,ZIP (Extract "btcontroller" folder to sdcard.) <br>
+- <a href="https://sfile.mobi/xAO5V00Kd27">Download Keyboard.zip</a> (Extract "btcontroller" folder to sdcard.) <br>
 <img height="128" width="200" src="https://user-images.githubusercontent.com/36059629/37076913-7d82d236-2213-11e8-80de-0fe28c692136.png"/><br><br>
 
 
