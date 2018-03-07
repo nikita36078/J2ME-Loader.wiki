@@ -49,6 +49,7 @@
 |   ~~24. Blood+~~ |  <a href="/../nikita36078/J2ME-Loader/issues/166">#166</a> Game Crash  | T   |    480x800|  P |  
 |   ~~25. PES 2014~~ |  <a href="/../nikita36078/J2ME-Loader/issues/202">#202</a> Game Crash  | NT   |    320x240|  P |  
 |   ~~26. Kamikaze 2: Way of Ninja~~ |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
+|   ~~27. 5ud0ku~~ |  <a href="/../nikita36078/J2ME-Loader/issues/179">#179</a> Duplicate and reverse Menu items | - | -   | P  |
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
