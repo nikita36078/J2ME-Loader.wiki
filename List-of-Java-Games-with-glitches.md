@@ -48,6 +48,7 @@
  | 23. ~~Pico Browser~~  | <a href="/../nikita36078/J2ME-Loader/issues/172">#172</a> Startup Error. |   NT |  240x320  |   P | 
 |   ~~24. Blood+~~ |  <a href="/../nikita36078/J2ME-Loader/issues/166">#166</a> Game Crash  | T   |    480x800|  P |  
 |   ~~25. PES 2014~~ |  <a href="/../nikita36078/J2ME-Loader/issues/202">#202</a> Game Crash  | NT   |    320x240|  P |  
+|   ~~26. Kamikaze 2: Way of Ninja~~ |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
@@ -79,7 +80,7 @@
 |   17. Heroes of War Sandstorm | Graphical Bug, Flickering Issue. [▣](https://user-images.githubusercontent.com/36059629/36269572-68962328-12b4-11e8-9fe5-809c75d50814.png) |  NT | 240x320  | P   |  
 |  18. Eon the Dragon 2|  Stuck at loading screen. [▣](https://user-images.githubusercontent.com/36059629/36269840-335ae166-12b5-11e8-8210-c3ca5d1b5e44.png)|  NT | 240x320   |P    |  
 |   19. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/180">#180</a> Graphical Bug. | NT   |   240x320 |   P|  
-|   20. Kamikaze 2: Way of Ninja |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
+ |   20. Nova Legacy|  <a href="/../nikita36078/J2ME-Loader/issues/206">#206</a> Crashing Issue | T   |    640x360|  L  |
 |  21. Silent Hill 1<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  |    
 |   22. Guitar Hero 5 | <a href="/../nikita36078/J2ME-Loader/issues/118">#118</a> Slow Fps | T   |   360x640|  -  |      
 |  23. WWE 2010  | <a href="/../nikita36078/J2ME-Loader/issues/122">#122</a> Graphical Bug.  | -   |   - |   -|  
@@ -105,7 +106,7 @@
  |   43. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
  |   44. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
  |   45. Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
- |   46. Nova Legacy|  <a href="/../nikita36078/J2ME-Loader/issues/206">#206</a> Crashing Issue | T   |    640x360|  L  |
+
 
 
 <!-- ↑ Paste the code above this line ↑ -->
