@@ -20,10 +20,9 @@ After downloading BT Controller and BT Controller Editor download your desired k
 ```(based on Heroes Lore Zero)```
 <br><img height="300" width="176" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
 </p></details>
-- <a href="https://sfile.mobi/xAO5V00Kd27">Download Keyboard.zip</a> (Extract "btcontroller" folder to sdcard.) <br>
-<img height="128" width="200" src="https://user-images.githubusercontent.com/36059629/37076913-7d82d236-2213-11e8-80de-0fe28c692136.png"/><br><br>
-
-
+- <a href="https://sfile.mobi/F0A53kwOk07">Download Keyboard.zip</a> (Extract "btcontroller" folder to sdcard.) <br>
+<img height="128" width="220" src="https://user-images.githubusercontent.com/36059629/37076913-7d82d236-2213-11e8-80de-0fe28c692136.png"/><br><br>
+<img height="128" width="220" src="https://user-images.githubusercontent.com/36059629/37086497-addc1a4a-2232-11e8-9272-9a374f2f9a5a.png"/><br><br>
 
 **Other Keyboards:**<br>
 \- [Keyboard 1](http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME_LOADER)<br>
