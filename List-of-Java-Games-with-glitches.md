@@ -64,7 +64,7 @@
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
 |1. Gangstar 3: Miami Vindication & Gangstar Rio: City of Saints|  <a href="/../nikita36078/J2ME-Loader/issues/209">#209</a> Graphical Bug.| T | 640x360 | L  | 
-|2. Icy Tower Jump|<a href="/../nikita36078/J2ME-Loader/issues/210">#210</a> Graphical Bug.|T|360x640|P|
+|  2. Asphalt 3 Street Rules 3D|  <a href="/../nikita36078/J2ME-Loader/issues/197">#197</a> Startup Error. | NT   |    240x400, 480x800|  P  |
 |3. Midnight Bowling 3|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. |T|360x640|P|
 |   4. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  |
 |5. Real Football 2018| <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Converting Issue.|T|640x360|L|
@@ -102,11 +102,10 @@
  |   37. Crash Mutant Island|  <a href="/../nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x400, 480x800|  P  |
  |   38. Sim City Societies|  <a href="/../nikita36078/J2ME-Loader/issues/194">#194</a> Startup Error. |-   |    - |  -  |
  |   39. Mission Impossible 3|  <a href="/../nikita36078/J2ME-Loader/issues/196">#196</a> Blackscreen. | NT   |    240x320, 352x416|  P  |
- |   40. Asphalt 3 Street Rules 3D|  <a href="/../nikita36078/J2ME-Loader/issues/197">#197</a> Startup Error. | NT   |    240x400, 480x800|  P  |
- |   41. Tankzors Pro|  <a href="/../nikita36078/J2ME-Loader/issues/198">#198</a> Startup Error. | -   |  -|  -  |
- |   42. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
- |   43. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
- |   44. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
+ |   40. Tankzors Pro|  <a href="/../nikita36078/J2ME-Loader/issues/198">#198</a> Startup Error. | -   |  -|  -  |
+ |   41. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
+ |   42. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
+ |   43. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
 
 
 
