@@ -64,11 +64,11 @@
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
 |1. Gangstar 3: Miami Vindication & Gangstar Rio: City of Saints|  <a href="/../nikita36078/J2ME-Loader/issues/209">#209</a> Graphical Bug.| T | 640x360 | L  | 
-|2. Icy Tower Jump|Graphical Bug: Invisible blocks and character. [▣](https://user-images.githubusercontent.com/36059629/36263798-f8b02620-12a5-11e8-9119-dbbd7b5ceb65.jpg) |T|360x640|P|
-|3. Midnight Bowling 3| Invisible pins and bowling ball. [▣](https://user-images.githubusercontent.com/36059629/35844677-a1c5380e-0b49-11e8-9dec-9ff83e91afd9.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36083692-3a8a8206-0ff0-11e8-8bfa-c8ae57a26b81.png)|T|360x640|P|
+|2. Icy Tower Jump|<a href="/../nikita36078/J2ME-Loader/issues/210">#210</a> Graphical Bug.|T|360x640|P|
+|3. Midnight Bowling 3|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. |T|360x640|P|
 |   4. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  |
-|5. Real Football 2014-17| Can't be converted, j2me loader will crash while converting|T|640x360|L|
-|6. Shrek Forever After|Laggy/Slow FPS even if filter is disabled.|T|360x640|L|
+|5. Real Football 2018| <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Converting Issue.|T|640x360|L|
+|   6. Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
 |7. Crazy Penguin, Johny Bravo & How to Train Your Dragon|<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering Issue, Stuck|T|-|-|
 |8. Micro Counter Strike & Other 3D Games | <a href="/../nikita36078/J2ME-Loader/issues/103">#103</a> Blank Screen.  |  - |  - | -  | 
 |9. WWE Smackdown vs Raw, Need for Speed Shift 3D & Asphalt 3 3D  | <a href="/../nikita36078/J2ME-Loader/issues/97">#97</a> 3D games have bumpy colors.   | -  |  - |    -| 
@@ -107,7 +107,7 @@
  |   42. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
  |   43. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
  |   44. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
- |   45. Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
+
 
 
 
