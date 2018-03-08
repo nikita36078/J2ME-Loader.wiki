@@ -63,7 +63,7 @@
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
-|1. Gangstar 3: Miami Vindication & Gangstar Rio: City of Saints|  Graphical Bug: <br/>Games are totally playable but the shadows are square instead of circle. [▣](https://user-images.githubusercontent.com/36059629/36123035-661476de-1086-11e8-90fe-f0038ae51de9.jpg)| T | 640x360 | L  | 
+|1. Gangstar 3: Miami Vindication & Gangstar Rio: City of Saints|  <a href="/../nikita36078/J2ME-Loader/issues/209">#209</a> Graphical Bug.| T | 640x360 | L  | 
 |2. Icy Tower Jump|Graphical Bug: Invisible blocks and character. [▣](https://user-images.githubusercontent.com/36059629/36263798-f8b02620-12a5-11e8-9119-dbbd7b5ceb65.jpg) |T|360x640|P|
 |3. Midnight Bowling 3| Invisible pins and bowling ball. [▣](https://user-images.githubusercontent.com/36059629/35844677-a1c5380e-0b49-11e8-9dec-9ff83e91afd9.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36083692-3a8a8206-0ff0-11e8-8bfa-c8ae57a26b81.png)|T|360x640|P|
 |   4. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  |
