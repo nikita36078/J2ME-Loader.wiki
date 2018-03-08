@@ -50,6 +50,7 @@
 |   ~~25. PES 2014~~ |  <a href="/../nikita36078/J2ME-Loader/issues/202">#202</a> Game Crash  | NT   |    320x240|  P |  
 |   ~~26. Kamikaze 2: Way of Ninja~~ |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
 |   ~~27. 5ud0ku~~ |  <a href="/../nikita36078/J2ME-Loader/issues/179">#179</a> Duplicate and reverse Menu items | - | -   | P  |
+|   ~~28. Might and Magic~~ |  <a href="/../nikita36078/J2ME-Loader/issues/184">#184</a> Font Issue. | NT| 240x320   | P  |
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
