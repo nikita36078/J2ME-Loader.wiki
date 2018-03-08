@@ -1,6 +1,6 @@
 ## Use Your Android Device As A Bluetooth Gamepad For Another
 
-<img height="240" width="400" src="https://user-images.githubusercontent.com/36059629/36943686-18718556-1fc8-11e8-87f4-19d6f8d915da.png"/>
+<img height="240" width="420" src="https://user-images.githubusercontent.com/36059629/36943686-18718556-1fc8-11e8-87f4-19d6f8d915da.png"/>
 
 **Requirements:**
 
@@ -18,7 +18,7 @@ After downloading BT Controller and BT Controller Editor download your desired k
 <details><summary><b>Keyboard</b></summary><p>
 
 ```(based on Heroes Lore Zero)```
-<br><img height="300" width="176" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
+<br><img height="220" width="128" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
 </p></details>
 
 \- Landscape: [Small](http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME01)<br>
@@ -30,9 +30,9 @@ After downloading BT Controller and BT Controller Editor download your desired k
 
 **Other Keyboards:**<br>
 \- [Keyboard 1](http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME_LOADER)<br>
-<img height="128" width="200" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520026297&imagefilename=J2ME_LOADER.png"/><br>
+<img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520026297&imagefilename=J2ME_LOADER.png"/><br>
 
 \- [Keyboard 2](http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME_LOADER_2)<br>
-<img height="128" width="200" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520155607&imagefilename=J2ME_LOADER_2.png"/>
+<img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520155607&imagefilename=J2ME_LOADER_2.png"/>
 <br><br>
-**Note:** I didn't put tutorial on how to use Bt Controller because it is a user friendly/easy to use app,  just download the  keyboard controls above and set it as your default controls for j2me loader.
+**Note:** I didn't put tutorial on how to use BT Controller because it is a user friendly/easy to use app,  just download the  keyboard controls above and set it as your default controls for j2me loader.
