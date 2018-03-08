@@ -21,7 +21,7 @@ After downloading BT Controller and BT Controller Editor download your desired k
 <br><img height="300" width="176" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
 </p></details>
 - <a href="https://sfile.mobi/RAmFL2x3WK7">Download Keyboard.zip</a> (Extract "btcontroller" folder to sdcard.) <br>
-<img height="128" width="220" src="https://user-images.githubusercontent.com/36059629/37076913-7d82d236-2213-11e8-80de-0fe28c692136.png"/><br><br>
+<img height="128" width="220" src="https://user-images.githubusercontent.com/36059629/37127710-f0efb056-22b1-11e8-8497-a339ec171634.png"/><br><br>
 <img height="128" width="220" src="https://user-images.githubusercontent.com/36059629/37086497-addc1a4a-2232-11e8-9272-9a374f2f9a5a.png"/><br><br>
 
 **Other Keyboards:**<br>
