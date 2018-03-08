@@ -20,9 +20,13 @@ After downloading BT Controller and BT Controller Editor download your desired k
 ```(based on Heroes Lore Zero)```
 <br><img height="300" width="176" src="https://user-images.githubusercontent.com/36059629/36944048-fc5d425e-1fce-11e8-84c5-c3072e6cf3dc.png">
 </p></details>
-- <a href="https://sfile.mobi/fohgX4KVZ67">Download Keyboard.zip</a> (Extract "btcontroller" folder to sdcard.) <br>
-<img height="128" width="220" src="https://user-images.githubusercontent.com/36059629/37127710-f0efb056-22b1-11e8-8497-a339ec171634.png"/><br><br>
-<img height="128" width="220" src="https://user-images.githubusercontent.com/36059629/37086497-addc1a4a-2232-11e8-9272-9a374f2f9a5a.png"/><br><br>
+
+\- Landscape: [Small](http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME01)<br>
+<img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495123&imagefilename=j2me01.png"/><br>
+\- Landscape: [Medium](http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME02)<br>
+<img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495258&imagefilename=j2me02.png"/><br>
+\- [Portrait](http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME03)<br>
+<img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495365&imagefilename=j2me03.png"/><br>
 
 **Other Keyboards:**<br>
 \- [Keyboard 1](http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME_LOADER)<br>
