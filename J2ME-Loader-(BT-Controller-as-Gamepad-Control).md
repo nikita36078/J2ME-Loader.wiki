@@ -26,4 +26,4 @@ After downloading BT Controller and BT Controller Editor download your desired k
 <img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495365&imagefilename=j2me03.png"/><br><br>
 
 
-**Note:** I didn't put tutorial on how to use BT Controller because it's a user friendly/easy to use,  just download the keyboard controls above and set it as your default controls for j2me loader.
+**Note:** I didn't put tutorial on how to use BT Controller because it's a user friendly app, just download the keyboard controls above and set it as your default control for j2me loader.
