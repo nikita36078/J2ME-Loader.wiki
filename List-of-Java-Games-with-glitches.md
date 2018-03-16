@@ -54,6 +54,7 @@
 |~~29. Midnight Bowling 3~~|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. |T|360x640|P|
 |   ~~30. Heroes of War Sandstorm~~ | <a href="/../nikita36078/J2ME-Loader/issues/128">#128</a> Crashing Issue. |  NT | 240x320  | P   |  
 |   ~~31. Tony Hawk Vert~~ | Resize the screen to 240x400 to avoid graphical bug. |  T  |  480x800 | P   |
+|~~32. Crazy Penguin, Johny Bravo & How to Train Your Dragon~~|<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering, Freezing Issue|-|-|-|
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
@@ -72,7 +73,7 @@
 |   4. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  |
 |5. Real Football 2018| <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Converting Issue.|T|640x360|L|
 |   6. Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
-|7. Crazy Penguin, Johny Bravo & How to Train Your Dragon|<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering Issue, Stuck|T|-|-|
+ |   7. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
 |8. Micro Counter Strike & Other 3D Games | <a href="/../nikita36078/J2ME-Loader/issues/103">#103</a> Blank Screen.  |  - |  - | -  | 
 |9. WWE Smackdown vs Raw, Need for Speed Shift 3D & Asphalt 3 3D  | <a href="/../nikita36078/J2ME-Loader/issues/97">#97</a> 3D games have bumpy colors.   | -  |  - |    -| 
 |10. Tetris Revolution | <a href="/../nikita36078/J2ME-Loader/issues/100">#100</a> Graphical Bug. | NT   |  240x320 |  P | 
@@ -82,7 +83,7 @@
  |   14. Duke Nukem 3D|  <a href="/../nikita36078/J2ME-Loader/issues/214">#214</a> Freezing Issue. | NT   |    240x320|  P  |
 |   15. Ice Age 2 - Arctic Slide | <a href="/../nikita36078/J2ME-Loader/issues/226">#226</a> Crashing Issue.  |  NT | 240x320   |  P | 
 |   16. Extreme Air Snowboarding 3D |  <a href="/../nikita36078/J2ME-Loader/issues/224">#224</a> Graphical Bug.|  NT  | 240x320   |  P |   
- |   17. King of Fifhter 2013|  <a href="/../nikita36078/J2ME-Loader/issues/216">#216</a> | -   |    360x640|  P  |
+ |   17. King of Fighter 2013|  <a href="/../nikita36078/J2ME-Loader/issues/216">#216</a> | -   |    360x640|  P  |
 |  18. Eon the Dragon 2|   <a href="/../nikita36078/J2ME-Loader/issues/225">#225</a> Freezing Issue.|  NT | 240x320   |P    |  
 |   19. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/180">#180</a> Graphical Bug. | NT   |   240x320 |   P|  
  |   20. Nova Legacy|  <a href="/../nikita36078/J2ME-Loader/issues/206">#206</a> Crashing Issue | T   |    640x360|  L  |
@@ -106,9 +107,8 @@
  |   38. Sim City Societies|  <a href="/../nikita36078/J2ME-Loader/issues/194">#194</a> Startup Error. |-   |    - |  -  |
  |   39. Mission Impossible 3|  <a href="/../nikita36078/J2ME-Loader/issues/196">#196</a> Blackscreen. | NT   |    240x320, 352x416|  P  |
  |   40. Tankzors Pro|  <a href="/../nikita36078/J2ME-Loader/issues/198">#198</a> Startup Error. | -   |  -|  -  |
- |   41. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
- |   42. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
- |   43. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
+ |   41. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
+ |   42. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
 
 
 
