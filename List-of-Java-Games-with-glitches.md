@@ -75,15 +75,15 @@
 |7. Crazy Penguin, Johny Bravo & How to Train Your Dragon|<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering Issue, Stuck|T|-|-|
 |8. Micro Counter Strike & Other 3D Games | <a href="/../nikita36078/J2ME-Loader/issues/103">#103</a> Blank Screen.  |  - |  - | -  | 
 |9. WWE Smackdown vs Raw, Need for Speed Shift 3D & Asphalt 3 3D  | <a href="/../nikita36078/J2ME-Loader/issues/97">#97</a> 3D games have bumpy colors.   | -  |  - |    -| 
-|10. Tetris Revolution | <a href="/../nikita36078/J2ME-Loader/issues/100">#100</a> Graphical Bug. [▣](https://user-images.githubusercontent.com/22563129/35894530-1acbe51e-0bee-11e8-9596-8dc68d3f03d0.png) | NT   |  240x320 |  P | 
+|10. Tetris Revolution | <a href="/../nikita36078/J2ME-Loader/issues/100">#100</a> Graphical Bug. | NT   |  240x320 |  P | 
 |11. Asphalt 6 | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Flickering issue.   |  -  | 480x800  | -  |  
 | 12. 4x4 Extreme Rally  | <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a> Broken Manifest   |   - |  All Screen Version|-   |  
-|  13. Diamond Rush  |  <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a>  Blank Screen, <a href="/../nikita36078/J2ME-Loader/issues/125">#125</a>  Error Startup (OS 5.0 - 6.0.1). | -  | All Screen Version | - |
+|  13. Diamond Rush  |  <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a>  Blank Screen<br><a href="/../nikita36078/J2ME-Loader/issues/125">#125</a>  Error Startup (OS 5.0 - 6.0.1). | -  | All Screen Version | - |
  |   14. Duke Nukem 3D|  <a href="/../nikita36078/J2ME-Loader/issues/214">#214</a> Freezing Issue. | NT   |    240x320|  P  |
 |   15. Ice Age 2 - Arctic Slide | Game Crash. [▣](https://user-images.githubusercontent.com/36059629/36262196-b34296ee-12a1-11e8-9402-9bf95f323458.jpg) |  NT | 240x320   |  P | 
-|   16. Extreme Air Snowboarding 3D | Graphical Bug. [▣](https://user-images.githubusercontent.com/36059629/36297642-d138ea4e-132e-11e8-8b37-3d5dad801250.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36297713-4964e518-132f-11e8-83bd-23c7ded52b2a.png)|  NT  | 240x320   |  P |   
+|   16. Extreme Air Snowboarding 3D |  <a href="/../nikita36078/J2ME-Loader/issues/224">#224</a> Graphical Bug.|  NT  | 240x320   |  P |   
  |   17. King of Fifhter 2013|  <a href="/../nikita36078/J2ME-Loader/issues/216">#216</a> | -   |    360x640|  P  |
-|  18. Eon the Dragon 2|  Stuck at loading screen. [▣](https://user-images.githubusercontent.com/36059629/36269840-335ae166-12b5-11e8-8210-c3ca5d1b5e44.png)|  NT | 240x320   |P    |  
+|  18. Eon the Dragon 2|   <a href="/../nikita36078/J2ME-Loader/issues/225">#225</a> Freezing Issue.|  NT | 240x320   |P    |  
 |   19. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/180">#180</a> Graphical Bug. | NT   |   240x320 |   P|  
  |   20. Nova Legacy|  <a href="/../nikita36078/J2ME-Loader/issues/206">#206</a> Crashing Issue | T   |    640x360|  L  |
 |  21. Silent Hill 1<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  |    
