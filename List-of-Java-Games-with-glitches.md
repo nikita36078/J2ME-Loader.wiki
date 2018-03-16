@@ -80,7 +80,7 @@
 | 12. 4x4 Extreme Rally  | <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a> Broken Manifest   |   - |  All Screen Version|-   |  
 |  13. Diamond Rush  |  <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a>  Blank Screen<br><a href="/../nikita36078/J2ME-Loader/issues/125">#125</a>  Error Startup (OS 5.0 - 6.0.1). | -  | All Screen Version | - |
  |   14. Duke Nukem 3D|  <a href="/../nikita36078/J2ME-Loader/issues/214">#214</a> Freezing Issue. | NT   |    240x320|  P  |
-|   15. Ice Age 2 - Arctic Slide | Game Crash. [▣](https://user-images.githubusercontent.com/36059629/36262196-b34296ee-12a1-11e8-9402-9bf95f323458.jpg) |  NT | 240x320   |  P | 
+|   15. Ice Age 2 - Arctic Slide | <a href="/../nikita36078/J2ME-Loader/issues/226">#226</a> Crashing Issue.  |  NT | 240x320   |  P | 
 |   16. Extreme Air Snowboarding 3D |  <a href="/../nikita36078/J2ME-Loader/issues/224">#224</a> Graphical Bug.|  NT  | 240x320   |  P |   
  |   17. King of Fifhter 2013|  <a href="/../nikita36078/J2ME-Loader/issues/216">#216</a> | -   |    360x640|  P  |
 |  18. Eon the Dragon 2|   <a href="/../nikita36078/J2ME-Loader/issues/225">#225</a> Freezing Issue.|  NT | 240x320   |P    |  
