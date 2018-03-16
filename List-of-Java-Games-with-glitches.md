@@ -51,6 +51,7 @@
 |   ~~26. Kamikaze 2: Way of Ninja~~ |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
 |   ~~27. 5ud0ku~~ |  <a href="/../nikita36078/J2ME-Loader/issues/179">#179</a> Duplicate and reverse Menu items<br><a href="/../nikita36078/J2ME-Loader/issues/178">#178</a> Crasing Issue. | - | -   | P  |
 |   ~~28. Might and Magic~~ |  <a href="/../nikita36078/J2ME-Loader/issues/184">#184</a> Font Issue. | NT| 240x320   | P  |
+|~~29. Midnight Bowling 3~~|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. |T|360x640|P|
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
@@ -65,7 +66,7 @@
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
 |1. Gangstar 3: Miami Vindication & Gangstar Rio: City of Saints|  <a href="/../nikita36078/J2ME-Loader/issues/209">#209</a> Graphical Bug.| T | 640x360 | L  | 
 |  2. Asphalt 3 Street Rules 3D|  <a href="/../nikita36078/J2ME-Loader/issues/197">#197</a> Startup Error. | NT   |    240x400, 480x800|  P  |
-|3. Midnight Bowling 3|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. |T|360x640|P|
+|3. Midnight Bowling 3|<a href="/../nikita36078/J2ME-Loader/issues/223">#223</a> FPS Drop. |T|360x640|P|
 |   4. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  |
 |5. Real Football 2018| <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Converting Issue.|T|640x360|L|
 |   6. Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
@@ -106,7 +107,8 @@
  |   41. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
  |   42. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
  |   43. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
-
+ |   44. Duke Nukem 3D|  <a href="/../nikita36078/J2ME-Loader/issues/214">#214</a> Freezing Issue. | NT   |    240x320|  P  |
+ |   45. King of Fifhter 2013|  <a href="/../nikita36078/J2ME-Loader/issues/216">#216</a> | -   |    360x640|  P  |
 
 
 
