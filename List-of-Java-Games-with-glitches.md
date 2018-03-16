@@ -75,7 +75,7 @@
 |5. Real Football 2018| <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Converting Issue.|T|640x360|L|
 |   6. Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
  |   7. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
-|8. Micro Counter Strike & Other 3D Games | <a href="/../nikita36078/J2ME-Loader/issues/227">#227</a> Graphical Bug.  |  NT |  240x320| P  | 
+|8. Micro Counter Strike | <a href="/../nikita36078/J2ME-Loader/issues/227">#227</a> Graphical Bug.  |  NT |  240x320| P  | 
 |9. WWE Smackdown vs Raw, Need for Speed Shift 3D & Asphalt 3 3D  | <a href="/../nikita36078/J2ME-Loader/issues/97">#97</a> 3D games have bumpy colors.   | -  |  - |    -| 
 |10. Tetris Revolution | <a href="/../nikita36078/J2ME-Loader/issues/100">#100</a> Graphical Bug. | NT   |  240x320 |  P | 
 |11. Asphalt 6 | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Flickering issue.   |  -  | 480x800  | -  |  
