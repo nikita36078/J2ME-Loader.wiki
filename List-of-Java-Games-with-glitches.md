@@ -53,6 +53,7 @@
 |   ~~28. Might and Magic~~ |  <a href="/../nikita36078/J2ME-Loader/issues/184">#184</a> Font Issue. | NT| 240x320   | P  |
 |~~29. Midnight Bowling 3~~|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. |T|360x640|P|
 |   ~~30. Heroes of War Sandstorm~~ | <a href="/../nikita36078/J2ME-Loader/issues/128">#128</a> Crashing Issue. |  NT | 240x320  | P   |  
+|   ~~31. Tony Hawk Vert~~ | Resize the screen to 240x400 to avoid graphical bug. |  T  |  480x800 | P   |
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
@@ -78,7 +79,7 @@
 |11. Asphalt 6 | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Flickering issue.   |  -  | 480x800  | -  |  
 | 12. 4x4 Extreme Rally  | <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a> Broken Manifest   |   - |  All Screen Version|-   |  
 |  13. Diamond Rush  |  <a href="/../nikita36078/J2ME-Loader/issues/62">#62</a>  Blank Screen, <a href="/../nikita36078/J2ME-Loader/issues/125">#125</a>  Error Startup (OS 5.0 - 6.0.1). | -  | All Screen Version | - |
-|   14. Tony Hawk Vert |  Graphical Bug, Flickering Issue. [▣](https://user-images.githubusercontent.com/36059629/36258798-039dc484-1297-11e8-9686-3c0203dc04a9.png)|  T  |  640x360 | L   |
+ |   14. Duke Nukem 3D|  <a href="/../nikita36078/J2ME-Loader/issues/214">#214</a> Freezing Issue. | NT   |    240x320|  P  |
 |   15. Ice Age 2 - Arctic Slide | Game Crash. [▣](https://user-images.githubusercontent.com/36059629/36262196-b34296ee-12a1-11e8-9402-9bf95f323458.jpg) |  NT | 240x320   |  P | 
 |   16. Extreme Air Snowboarding 3D | Graphical Bug. [▣](https://user-images.githubusercontent.com/36059629/36297642-d138ea4e-132e-11e8-8b37-3d5dad801250.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/36297713-4964e518-132f-11e8-83bd-23c7ded52b2a.png)|  NT  | 240x320   |  P |   
  |   17. King of Fifhter 2013|  <a href="/../nikita36078/J2ME-Loader/issues/216">#216</a> | -   |    360x640|  P  |
@@ -108,7 +109,7 @@
  |   41. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
  |   42. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
  |   43. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
- |   44. Duke Nukem 3D|  <a href="/../nikita36078/J2ME-Loader/issues/214">#214</a> Freezing Issue. | NT   |    240x320|  P  |
+
 
 
 
