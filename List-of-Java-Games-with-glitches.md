@@ -51,11 +51,14 @@
 |   ~~26. Kamikaze 2: Way of Ninja~~ |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
 |   ~~27. 5ud0ku~~ |  <a href="/../nikita36078/J2ME-Loader/issues/179">#179</a> Duplicate and reverse Menu items<br><a href="/../nikita36078/J2ME-Loader/issues/178">#178</a> Crasing Issue. | - | -   | P  |
 |   ~~28. Might and Magic~~ |  <a href="/../nikita36078/J2ME-Loader/issues/184">#184</a> Font Issue. | NT| 240x320   | P  |
-|~~29. Midnight Bowling 3~~|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. |T|360x640|P|
+|~~29. Midnight Bowling 3~~|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. <br><a href="/../nikita36078/J2ME-Loader/issues/223">#223</a> FPS Drop.|T|360x640|P|
 |   ~~30. Heroes of War Sandstorm~~ | <a href="/../nikita36078/J2ME-Loader/issues/128">#128</a> Crashing Issue. |  NT | 240x320  | P   |  
 |   ~~31. Tony Hawk Vert~~ | Resize the screen to 240x400 to avoid graphical bug. |  T  |  480x800 | P   |
 |~~32. Crazy Penguin, Johny Bravo & How to Train Your Dragon~~|<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering, Freezing Issue|-|-|-|
 |33. ~~Micro Counter Strike~~ | <a href="/../nikita36078/J2ME-Loader/issues/103">#103</a> Blank Screen.  |  NT |  240x320 | P  | 
+|34. ~~Ice Age 2: Arctic Slide~~ | <a href="/../nikita36078/J2ME-Loader/issues/226">#228</a> Crashing Issue.  |  NT |  240x320 | P  |
+|35. ~~Comcraft 3D~~ | <a href="/../nikita36078/J2ME-Loader/issues/239">#239</a> Graphical Bug.  |  NT |  360x640 | P  |
+|34. ~~E-5 Underground~~ | <a href="/../nikita36078/J2ME-Loader/issues/242">#242</a> Freezing Issue.  |  NT |  240x320<br>320x240<br>360x640 | P  |
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
