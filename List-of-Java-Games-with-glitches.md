@@ -73,7 +73,7 @@
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
 |1. Gangstar 3: Miami Vindication & Gangstar Rio: City of Saints|  <a href="/../nikita36078/J2ME-Loader/issues/209">#209</a> Graphical Bug.| T | 640x360 | L  | 
 |  2. Asphalt 3 Street Rules 3D|  <a href="/../nikita36078/J2ME-Loader/issues/197">#197</a> Startup Error. | NT   |    240x400, 480x800|  P  |
-|3. Midnight Bowling 3|<a href="/../nikita36078/J2ME-Loader/issues/223">#223</a> FPS Drop. |T|360x640|P|
+ |   3. Blue FTP|  <a href="/../nikita36078/J2ME-Loader/issues/248">#248</a> Media Player Issue. | NT   |    240x320|  P  |
 |   4. Devil May Cry 3D |  <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error   | NT   |    240x320|  P  |
 |5. Real Football 2018| <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Converting Issue.|T|640x360|L|
 |   6. Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
@@ -122,9 +122,21 @@
  |   49. Prince of Persia Zero|  <a href="/../nikita36078/J2ME-Loader/issues/244">#244</a> Graphical Bug.<br>Freezing Issue<br>FPS Drop| NT   |    240x320|  P  |
  |   50. Facebook|  <a href="/../nikita36078/J2ME-Loader/issues/245">#245</a> Startup Error. | T   |   -|  P  |
  |   51. Comcraft 3D|  <a href="/../nikita36078/J2ME-Loader/issues/246">#246</a> Graphical Bug. | T   |    360x640|  P  |
- |   52. Blue FTP|  <a href="/../nikita36078/J2ME-Loader/issues/248">#248</a> Media Player Issue. | NT   |    240x320|  P  |
-
-
+ |   52. Rayman Kart|  <a href="/../nikita36078/J2ME-Loader/issues/253">#253</a> Freezing Issue. | NT   |    240x320|  P  |
+ |   53. Ghost Recon: Future Soldier|  <a href="/../nikita36078/J2ME-Loader/issues/256">#256</a> Sound Bug. | NT   |    240x320|  P  |
+ |   54. Modern Combat 2|  <a href="/../nikita36078/J2ME-Loader/issues/256">#256</a> Sound Bug. | NT   |    240x320|  P  |
+ |   55. Tankzors Pro 2D|  <a href="/../nikita36078/J2ME-Loader/issues/257">#257</a> Unplayable. | NT   |    240x320|  P  |
+ |   56. Crazy Taxi|  <a href="/../nikita36078/J2ME-Loader/issues/258">#258</a> Graphical Bug. | T   |    640x360|  L |
+ |   57. Redbull Motocross 3D|  <a href="/../nikita36078/J2ME-Loader/issues/259">#259</a> Graphical Bug. | NT   |    240x320|  P|
+ |   58. Fast and Furious Fugitive|  <a href="/../nikita36078/J2ME-Loader/issues/260">#260</a> Crashing Issue. | -  |    -|  -|
+ |   59. Killing Machine Nazi Zombies 3D|  <a href="/../nikita36078/J2ME-Loader/issues/262">#262</a> Converting Issue. | NT   |    240x320|  P|
+ |   60. Treasure Grab|  <a href="/../nikita36078/J2ME-Loader/issues/263">#263</a> Graphical Bug. | NT   |    240x320|  P|
+ |   61. Crash Test Dummies 2|  <a href="/../nikita36078/J2ME-Loader/issues/264">#264</a>  | T   |    360x640|  P|
+ |   62. The Sims 3: World Adventures|  <a href="/../nikita36078/J2ME-Loader/issues/265">#265</a> Blank Screen. | NT   |    240x320|  P|
+ |   63. Bomberman 3D|  <a href="/../nikita36078/J2ME-Loader/issues/267">#267</a> Crashing Issue.<br>Freezing Issue. | NT   |    240x320|  P|
+ |   64. Hulk|  <a href="/../nikita36078/J2ME-Loader/issues/269">#269</a> Startup Issue. | NT   |    240x320|  P|
+ |   65. Ragnarok Mage/Archer|  <a href="/../nikita36078/J2ME-Loader/issues/268">#268</a> Movement Issue. | NT   |    128x128|  P|
+ |   66. Sims 3 Ambitions|  <a href="/../nikita36078/J2ME-Loader/issues/270">#270</a> Crashing/Freezing Issue. | -   |    -|  -|
 
 
 
