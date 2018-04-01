@@ -113,6 +113,16 @@
  |   40. Tankzors Pro|  <a href="/../nikita36078/J2ME-Loader/issues/198">#198</a> Startup Error. | -   |  -|  -  |
  |   41. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
  |   42. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
+ |   43. 3D Covert Ops 1943|  <a href="/../nikita36078/J2ME-Loader/issues/228">#228</a> Freezing Issue. | NT   |    240x320|  P  |
+ |   44. Doom II RPG|  <a href="/../nikita36078/J2ME-Loader/issues/233">#233</a> Crashing Issue. | NT   |    240x320|  P  |
+ |   45. Ball Rush 2 Xmas |  <a href="/../nikita36078/J2ME-Loader/issues/235">#235</a> Freezing Issue. | NT   |    240x320|  P  |
+ |   46. NFS Carbon|  <a href="/../nikita36078/J2ME-Loader/issues/236">#236</a> Graphical Bug. | NT   |    240x320|  P  |
+ |   47. Metal Gear Acid 3D|  <a href="/../nikita36078/J2ME-Loader/issues/241">#241</a> Freezing Issue. | NT   |    240x320|  P  |
+ |   48. Call of Duty 2 2D|  <a href="/../nikita36078/J2ME-Loader/issues/243">#243</a> Startup Error. | NT   |  All |  P  |
+ |   49. Prince of Persia Zero|  <a href="/../nikita36078/J2ME-Loader/issues/244">#244</a> Graphical Bug.<br>Freezing Issue<br>FPS Drop| NT   |    240x320|  P  |
+ |   50. Facebook|  <a href="/../nikita36078/J2ME-Loader/issues/245">#245</a> Startup Error. | T   |   -|  P  |
+ |   51. Comcraft 3D|  <a href="/../nikita36078/J2ME-Loader/issues/246">#246</a> Graphical Bug. | T   |    360x640|  P  |
+ |   52. Blue FTP|  <a href="/../nikita36078/J2ME-Loader/issues/248">#248</a> Media Player Issue. | NT   |    240x320|  P  |
 
 
 
