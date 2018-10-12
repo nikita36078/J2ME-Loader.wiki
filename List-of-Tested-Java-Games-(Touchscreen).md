@@ -51,6 +51,7 @@
 |  Ghost Recon: Future Soldier   |  1.1.9    | 640x360     |  L (AR)|
 | Green Farm 3     |  1.0.4<br>1.0.3   | 240x400<br/>640x360     | L <br/>L (AR)|
 |Green Farm      |  1.2.0<br>1.5.5   | 240x400<br/>640x360     |  L<br/>L (AR)|
+|  GT Racing 2  | 1.0.3    | 640x360     |  L (AR)|
 |  Guitar Rock Tour 2    |  1.1.0   | 360 x640    |  P|
 |  Guitar Rock Tour   |1.0 2      | 640x360     |  L (AR)|
 |  H.A.W.X    |  1.0.5   | 360x640     |  P|
