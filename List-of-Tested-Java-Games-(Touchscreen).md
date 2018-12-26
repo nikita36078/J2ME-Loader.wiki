@@ -35,10 +35,12 @@
 |  Disney Magic Kingdoms  |     1.5.0  | 640x360     |  L (AR)|
 |  Dogz 2    |    1.0.7 | 360x640     |  P|
 |  Dragon Mania   |  1.0.0    | 640x360     |  L (AR)|
+|Draky and the Twilight Castle | 1.6.5 |240x320 |  P|
 |  Dungeon Hunter: Curse of Heaven  |    1.0.0   | 640x360     |  L (AR)|
 |   Earthworm Jim   |  1.0.1<br>1.1.0  | 240x400<br/>640x360     |  L<br/>L (AR)|
 |  Edge    |   4.4.0  | 360x640     |  P|
 |   Edge Extended  | 1.0.3     | 360x640    |  P|
+|Fantasy Warrior Legends | 1.0.25 |240x320 |  P|
 | Far Cry 2  |  1.0.6   | 640x360     |  L (AR)|
 |   Farm Frenzy 2  |1.1.0     | 640x360     |  L (AR)|
 |   Farm Frenzy   |  2.0.1   | 240x400    |  L |
