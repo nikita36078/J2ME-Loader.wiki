@@ -59,6 +59,7 @@
 |34. ~~Ice Age 2: Arctic Slide~~ | <a href="/../nikita36078/J2ME-Loader/issues/226">#228</a> Crashing Issue.  |  NT |  240x320 | P  |
 |35. ~~Comcraft 3D~~ | <a href="/../nikita36078/J2ME-Loader/issues/239">#239</a> Graphical Bug.  |  NT |  360x640 | P  |
 |34. ~~E-5 Underground~~ | <a href="/../nikita36078/J2ME-Loader/issues/242">#242</a> Freezing Issue.  |  NT |  240x320<br>320x240<br>360x640 | P  |
+|   35. ~~Medieval Combat Age of Glory~~ | <a href="/../nikita36078/J2ME-Loader/issues/180">#180</a> Graphical Bug. | NT   |   240x320 |   P|  
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
@@ -89,7 +90,7 @@
 |   16. Extreme Air Snowboarding 3D |  <a href="/../nikita36078/J2ME-Loader/issues/224">#224</a> Graphical Bug.|  NT  | 240x320   |  P |   
  |   17. King of Fighter 2013|  <a href="/../nikita36078/J2ME-Loader/issues/216">#216</a> | -   |    360x640|  P  |
 |  18. Eon the Dragon 2|   <a href="/../nikita36078/J2ME-Loader/issues/225">#225</a> Freezing Issue.|  NT | 240x320   |P    |  
-|   19. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/180">#180</a> Graphical Bug. | NT   |   240x320 |   P|  
+ |   19. Sims 3 Ambitions|  <a href="/../nikita36078/J2ME-Loader/issues/270">#270</a> Crashing/Freezing Issue. | -   |    -|  -|
  |   20. Nova Legacy|  <a href="/../nikita36078/J2ME-Loader/issues/206">#206</a> Crashing Issue | T   |    640x360|  L  |
 |  21. Silent Hill 1<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  |    
 |   22. Guitar Hero 5 | <a href="/../nikita36078/J2ME-Loader/issues/118">#118</a> Slow Fps | T   |   360x640|  -  |      
@@ -136,7 +137,7 @@
  |   63. Bomberman 3D|  <a href="/../nikita36078/J2ME-Loader/issues/267">#267</a> Crashing Issue.<br>Freezing Issue. | NT   |    240x320|  P|
  |   64. Hulk|  <a href="/../nikita36078/J2ME-Loader/issues/269">#269</a> Startup Issue. | NT   |    240x320|  P|
  |   65. Ragnarok Mage/Archer|  <a href="/../nikita36078/J2ME-Loader/issues/268">#268</a> Movement Issue. | NT   |    128x128|  P|
- |   66. Sims 3 Ambitions|  <a href="/../nikita36078/J2ME-Loader/issues/270">#270</a> Crashing/Freezing Issue. | -   |    -|  -|
+
 
 
 
