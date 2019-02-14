@@ -62,6 +62,8 @@
 |   35. Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/180">#180</a> Graphical Bug. | NT   |   240x320 |   P|  
 |36. Micro Counter Strike | <a href="/../nikita36078/J2ME-Loader/issues/227">#227</a> Graphical Bug.  |  NT |  240x320| P  | 
 |  37. Extreme Air Snowboarding 3D |  <a href="/../nikita36078/J2ME-Loader/issues/224">#224</a> Graphical Bug.|  NT  | 240x320   |  P |   
+ |   38. Hulk|  <a href="/../nikita36078/J2ME-Loader/issues/269">#269</a> Startup Issue. | NT   |    240x320|  P|
+  |   39. Mission Impossible 3|  <a href="/../nikita36078/J2ME-Loader/issues/196">#196</a> Blackscreen. | NT   |    240x320, 352x416|  P  |
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
@@ -81,7 +83,7 @@
 |5. Real Football 2018| <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Converting Issue.|T|640x360|L|
 |   6. Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
  |   7. Brothers in Arms 2D|  <a href="/../nikita36078/J2ME-Loader/issues/199">#199</a> Crashing Issue. | -   |    -|  - |
- |   8. Hulk|  <a href="/../nikita36078/J2ME-Loader/issues/269">#269</a> Startup Issue. | NT   |    240x320|  P|
+ |   8. The Sims 3: World Adventures|  <a href="/../nikita36078/J2ME-Loader/issues/265">#265</a> Blank Screen. | NT   |    240x320|  P|
 |9. WWE Smackdown vs Raw, Need for Speed Shift 3D & Asphalt 3 3D  | <a href="/../nikita36078/J2ME-Loader/issues/97">#97</a> 3D games have bumpy colors.   | -  |  - |    -| 
 |10. Tetris Revolution | <a href="/../nikita36078/J2ME-Loader/issues/100">#100</a> Graphical Bug. | NT   |  240x320 |  P | 
 |11. Asphalt 6 | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Flickering issue.   |  -  | 480x800  | -  |  
@@ -112,7 +114,7 @@
 |   36. Real Football 2018  |  <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  | 
  |   37. Crash Mutant Island|  <a href="/../nikita36078/J2ME-Loader/issues/165">#165</a> Startup Error. | NT   |    240x400, 480x800|  P  |
  |   38. Sim City Societies|  <a href="/../nikita36078/J2ME-Loader/issues/194">#194</a> Startup Error. |-   |    - |  -  |
- |   39. Mission Impossible 3|  <a href="/../nikita36078/J2ME-Loader/issues/196">#196</a> Blackscreen. | NT   |    240x320, 352x416|  P  |
+ |   39. Bomberman 3D|  <a href="/../nikita36078/J2ME-Loader/issues/267">#267</a> Crashing Issue.<br>Freezing Issue. | NT   |    240x320|  P|
  |   40. Tankzors Pro|  <a href="/../nikita36078/J2ME-Loader/issues/198">#198</a> Startup Error. | -   |  -|  -  |
  |   41. Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
  |   42. Age of Empires II|  <a href="/../nikita36078/J2ME-Loader/issues/203">#203</a> Graphical Bug. | NT   |    240x320|  P  |
@@ -135,8 +137,7 @@
  |   59. Killing Machine Nazi Zombies 3D|  <a href="/../nikita36078/J2ME-Loader/issues/262">#262</a> Converting Issue. | NT   |    240x320|  P|
  |   60. Treasure Grab|  <a href="/../nikita36078/J2ME-Loader/issues/263">#263</a> Graphical Bug. | NT   |    240x320|  P|
  |   61. Crash Test Dummies 2|  <a href="/../nikita36078/J2ME-Loader/issues/264">#264</a>  | T   |    360x640|  P|
- |   62. The Sims 3: World Adventures|  <a href="/../nikita36078/J2ME-Loader/issues/265">#265</a> Blank Screen. | NT   |    240x320|  P|
- |   63. Bomberman 3D|  <a href="/../nikita36078/J2ME-Loader/issues/267">#267</a> Crashing Issue.<br>Freezing Issue. | NT   |    240x320|  P|
+
 
 
 
