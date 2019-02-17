@@ -17,6 +17,7 @@
 |Air Strike 1944   |1.0.0 |240x320 |P |
 |Ancient Empires II  |1.0.2 | 240x320 |P |
 |And 1  Street Basketball  |  1.0.1| 240x320   |  P    |
+|Bounce | 1.21 | 128x160 | P |
 |Brothers & Arms Earned in Blood  |1.0.0| 240x320 |  P    |
 |Command and Conquer|4.17.98|240x320|P|
 |Death Trap |1.0.0 |128x128 |P|
@@ -38,15 +39,16 @@
 |   Madagascar Escape 2 Africa   |1.0.2|   240x320   |  P    |
 |Moony and the Valley of the Gems |2.0.4 |240x320 |P|
 |   MU Blood Empire |  1.0|   240x320   |  P    |
-|Opal's Quest |1.15.0 |240x320 |P|
+|    Opal's Quest |1.15.0 |240x320 |P|
 |    Prince Of Persia Warrior Within  |  1.0.0<br>1.0.5| 240x320<br>352x416   |  P    |
 |    Resident Evil - Degeneration  | 1.0.0|  240x320   |  P    |
+|    Sola Rola | 1.0.4 | 240x320 | P |
 |    Splinter Cell: Rainbow 6 Vegas | 1.0.0|  240x320   |  P    |
 |    Splinter Cell: Rainbow Six 3|1.0.1 |   240x320   |  P    |
-|   Shadowalker   | 1.0.3 | 240x320   |  P    |
+|    Shadowalker   | 1.0.3 | 240x320   |  P    |
 |    Skate.  |   1.42.98|352x416 |  P    |
 |    Special Crime Unit  | 1.0.2|  240x320   |  P    |
-|Spyro The Eternal Night|0.5.0|240x320|P|
+|    Spyro The Eternal Night|0.5.0|240x320|P|
 |    Stranded  |  1.0.1 |240x320   |  P    |
 |    Stranded 2  |  1.0.4 |240x320   |  P    |
 |The Chaos Engine|1.0.3|240x320|P|
