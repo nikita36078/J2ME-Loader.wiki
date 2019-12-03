@@ -7,7 +7,7 @@
 [ <a  href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-bot">Bottom</a> ]
 </p>
 
-## List of Games with Bugs
+## List of Java Games with Bugs
 
 <table>
 <td >
@@ -30,6 +30,7 @@
 |  Age of Empires III Asian Dynasties | <a href="/../nikita36078/J2ME-Loader/issues/510">#510</a> Startup Problem  | NT   | 240x320  | P  | 
 | Anito Call of the Lands  | <a href="/../nikita36078/J2ME-Loader/issues/591">#591</a> Graphical Bug. |   NT |  176x220  |   P |
 | Angry Birds  | <a href="/../nikita36078/J2ME-Loader/issues/144">#144</a> Sound Issue. |   NT |  240x320  |   P |
+| Assassins Creed | <a href="/../nikita36078/J2ME-Loader/issues/473">#473</a> Touch Problem, FPS |  T   | 640x360 | L  |  
 | Ball Rush 2 Xmas |  <a href="/../nikita36078/J2ME-Loader/issues/235">#235</a> Freezing Issue. | NT   |    240x320|  P  |
 | Block Breaker 3 Unlimited| <a href="/../nikita36078/J2ME-Loader/issues/599">#599</a>  Graphical Bug.|T|360x640|P| 
 | Blood+ |  <a href="/../nikita36078/J2ME-Loader/issues/166">#166</a> Game Crash  | T   |    480x800|  P |  
@@ -41,6 +42,7 @@
 | Dragon Island  |  <a href="/../nikita36078/J2ME-Loader/issues/110">#110</a>  Audio, Graphical Bug| NT   | 240x320   |  P  | 
 | E-5 Underground | <a href="/../nikita36078/J2ME-Loader/issues/242">#242</a> Freezing Issue.  |  NT |  240x320<br>320x240<br>360x640 | P  |
 | Extreme Air Snowboarding 3D |  <a href="/../nikita36078/J2ME-Loader/issues/224">#224</a> Graphical Bug.|  NT  | 240x320   |  P |
+| Fishing Hook | <a href="/../nikita36078/J2ME-Loader/issues/441">#441</a>  Crashing Issue  | NT   | 240x320 | P  |  
 | Galaxy on Fire 3D |    Menu Screen Flicker (Enable Immediate Processing)| NT   |240x320    | P   |
 | Galaxy on Fire 2 3D |    Menu Screen Flicker (Enable Immediate Processing)| NT   |240x320    | P   |
 | Gish  |  <a href="/../nikita36078/J2ME-Loader/issues/140">#140</a> Hanging Problem.  | NT    |    -|   P |
@@ -71,6 +73,7 @@
 | Ridge Racer | <a href="/../nikita36078/J2ME-Loader/issues/568">#568</a> Crashing Issue.  | NT   |  ALL  | P  |  
 |  Risk| <a href="/../nikita36078/J2ME-Loader/issues/529">#529</a> Startup Problem  | NT   | 240x320 | P  |  
 | Samurai Jack Samurai Showdown | <a href="/../nikita36078/J2ME-Loader/issues/542">#542</a> Crashing Isssue | NT   | 176x220  | P  | 
+|  Shadow of Egypt 3D | <a href="/../nikita36078/J2ME-Loader/issues/546">#546</a> Spinning Bug | NT   | 240x320  | P  |  
 | Snowball Fight| <a href="/../nikita36078/J2ME-Loader/issues/578">#578</a> Resolution Problem  | NT   | 128x160  | P  |  
 | Splinter Cell | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image.  | NT   | 176x208  | P  |  
 | Splinter Cell Conviction   | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image. | T  |   480x800 |  L | 
