@@ -74,6 +74,8 @@
 |  Risk| <a href="/../nikita36078/J2ME-Loader/issues/529">#529</a> Startup Problem  | NT   | 240x320 | P  |  
 | Samurai Jack Samurai Showdown | <a href="/../nikita36078/J2ME-Loader/issues/542">#542</a> Crashing Isssue | NT   | 176x220  | P  | 
 |  Shadow of Egypt 3D | <a href="/../nikita36078/J2ME-Loader/issues/546">#546</a> Spinning Bug | NT   | 240x320  | P  |  
+| Silent Hill 1 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Freezing Issue. |  NT|320x240<br/>240x400  |  L<br/>P  | 
+| Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Freezing Issue |  NT|320x240<br/>240x400  |  L<br/>P  | 
 | Snowball Fight| <a href="/../nikita36078/J2ME-Loader/issues/578">#578</a> Resolution Problem  | NT   | 128x160  | P  |  
 | Splinter Cell | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image.  | NT   | 176x208  | P  |  
 | Splinter Cell Conviction   | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image. | T  |   480x800 |  L | 
@@ -145,8 +147,6 @@
 | Real Football 2018  |  <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Unable to install  | T   |    240x400, 360x640|  L  |
 | Real Football 2018| <a href="/../nikita36078/J2ME-Loader/issues/163">#163</a> Converting Issue.|T|640x360|L|
 | Redbull Motocross 3D|  <a href="/../nikita36078/J2ME-Loader/issues/259">#259</a> Graphical Bug. | NT   |    240x320|  P|
-| Silent Hill 1 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  | 
-| Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Game hangs. |  NT|320x240<br/>240x400  |  L<br/>P  | 
 | Sim City Societies|  <a href="/../nikita36078/J2ME-Loader/issues/194">#194</a> Startup Error. |-   |    - |  -  |
 | Sims 3 Ambitions|  <a href="/../nikita36078/J2ME-Loader/issues/270">#270</a> Crashing/Freezing Issue. | -   |    -|  -|
 | Tankzors Pro|  <a href="/../nikita36078/J2ME-Loader/issues/198">#198</a> Startup Error. | -   |  -|  -  |
