@@ -13,7 +13,6 @@
 <td >
 <b>Game Type:</b> Touchscreen - <b>(T)</b>, Non-Touchscreen - <b>(NT)</b>
 <br><b>Orientation:</b> Landscape - <b>(L)</b>, Portrait - <b>(P)</b>
-<br><b>Screenshot:</b> <a  href="#">▣</a> - Click to view.
 </td>
 </table>
 
@@ -29,14 +28,14 @@
 | Age of Empires II Deluxe|  <a href="/../nikita36078/J2ME-Loader/issues/201">#201</a> Startup Error. | NT   |    240x320|  P  |
 | Angry Birds  | <a href="/../nikita36078/J2ME-Loader/issues/144">#144</a> Sound Issue. |   NT |  240x320  |   P |
 | Ball Rush 2 Xmas |  <a href="/../nikita36078/J2ME-Loader/issues/235">#235</a> Freezing Issue. | NT   |    240x320|  P  |
-| Block Breaker 3 Unlimited|Graphical Bug. [▣](https://user-images.githubusercontent.com/36059629/35844939-e40682d0-0b4a-11e8-8e8a-22b2192b44be.png)<br/>Game via (PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/35848599-aaf1c1e4-0b59-11e8-9dd9-ba5be41e6600.png)|T|360x640|P| 
+| Block Breaker 3 Unlimited| <a href="/../nikita36078/J2ME-Loader/issues/599">#599</a>  Graphical Bug.|T|360x640|P| 
 | Blood+ |  <a href="/../nikita36078/J2ME-Loader/issues/166">#166</a> Game Crash  | T   |    480x800|  P |  
 | Bomberman 3D|  <a href="/../nikita36078/J2ME-Loader/issues/267">#267</a> Crashing Issue.<br>Freezing Issue. | NT   |    240x320|  P|
 | Bounce |  <a href="/../nikita36078/J2ME-Loader/issues/129">#129</a> Graphical Bug.  | NT    |   128x128 |  P  | 
 | Comcraft 3D | <a href="/../nikita36078/J2ME-Loader/issues/239">#239</a> Graphical Bug.  |  NT |  360x640 | P  |
 | Crazy Penguin |<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering, Freezing Issue|-|-|-|
 | Doom 2 RPG |  <a href="/../nikita36078/J2ME-Loader/issues/145">#145</a> Graphical Bug.  |  NT  |  - | P   | 
-| Dragon Island  |  <a href="/../nikita36078/J2ME-Loader/issues/110">#110</a>  Graphical Bug: Invisible Status. [▣](https://user-images.githubusercontent.com/22563129/36336448-cd22a5d2-13c2-11e8-9542-874c0a6a9538.png)| NT   | 240x320   |  P  | 
+| Dragon Island  |  <a href="/../nikita36078/J2ME-Loader/issues/110">#110</a>  Audio, Graphical Bug| NT   | 240x320   |  P  | 
 | E-5 Underground | <a href="/../nikita36078/J2ME-Loader/issues/242">#242</a> Freezing Issue.  |  NT |  240x320<br>320x240<br>360x640 | P  |
 | Extreme Air Snowboarding 3D |  <a href="/../nikita36078/J2ME-Loader/issues/224">#224</a> Graphical Bug.|  NT  | 240x320   |  P |
 | Galaxy on Fire 3D |    Menu Screen Flicker (Enable Immediate Processing)| NT   |240x320    | P   |
@@ -51,26 +50,26 @@
 | Johny Bravo|<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering, Freezing Issue|-|-|-|
 | Kamikaze 2: Way of Ninja |  <a href="/../nikita36078/J2ME-Loader/issues/113">#113</a> Game Crash, Laggy  | NT | 352x416   | P  |
 | Medieval Combat Age of Glory | <a href="/../nikita36078/J2ME-Loader/issues/180">#180</a> Graphical Bug. | NT   |   240x320 |   P|  
-| Miami Nights 2|Graphical Bug:<br/>\- The title screen's image is not full. [▣](https://user-images.githubusercontent.com/36059629/35887627-e13a58f8-0bcf-11e8-8627-60685d770cc7.jpg)<br/>\- Tried to fix by activating buffered clearing, the title screen's image was fixed but the game's background becomes black and it flickers when touched. [▣](https://user-images.githubusercontent.com/36059629/35888064-63425e4e-0bd1-11e8-8359-d78ba0268005.jpg)|T|640x360|L| 
+| Miami Nights 2| <a href="/../nikita36078/J2ME-Loader/issues/595">#595</a>Graphical Bug|T|640x360|L| 
 | Micro Counter Strike | <a href="/../nikita36078/J2ME-Loader/issues/227">#227</a> Graphical Bug.<br/><a href="/../nikita36078/J2ME-Loader/issues/103">#103</a> Blank Screen.  |  NT |  240x320| P  | 
 | Midnight Bowling 3|<a href="/../nikita36078/J2ME-Loader/issues/211">#211</a> Graphical Bug. <br><a href="/../nikita36078/J2ME-Loader/issues/223">#223</a> FPS Drop.|T|360x640|P|
 | Might and Magic |  <a href="/../nikita36078/J2ME-Loader/issues/184">#184</a> Font Issue. | NT| 240x320   | P  |
-| Mission Impossible 3|  <a href="/../nikita36078/J2ME-Loader/issues/196">#196</a> Blackscreen. | NT   |    240x320, 352x416|  P  |
-| MU Blood Empire |  Graphical Bug when moving diagonally. [▣](https://user-images.githubusercontent.com/36059629/36263287-d981adba-12a4-11e8-931b-6d4e7f077766.jpg) | NT   |  240x320  | P   | 
-| My Life in New York  | Arrow buttons.<br/>My Life in New York: [▣](https://user-images.githubusercontent.com/36059629/35889126-382b63f0-0bd5-11e8-8f26-b1f823d61adf.jpg)|T|640x360|L| 
+| Mission Impossible 3|  <a href="/../nikita36078/J2ME-Loader/issues/196">#196</a>  Blackscreen. | NT   |    240x320, 352x416|  P  |
+| MU Blood Empire |  <a href="/../nikita36078/J2ME-Loader/issues/597">#597</a>  Graphical Bug. | NT   |  240x320  | P   | 
+| My Life in New York  |  <a href="/../nikita36078/J2ME-Loader/issues/596">#596</a> Arrow buttons.|T|640x360|L| 
 | Narnia 3| v1.1.0: Game will crash while in loading screen. <br>(Recommended Midlet Version: v1.0.7  for SATIO/Vivaz)  |T|640x360|L|
 | PES 2014 |  <a href="/../nikita36078/J2ME-Loader/issues/202">#202</a> Game Crash  | NT   |    320x240|  P |  
 | Pico Browser  | <a href="/../nikita36078/J2ME-Loader/issues/172">#172</a> Startup Error. |   NT |  240x320  |   P | 
 | Rally 3D   |  <a href="/../nikita36078/J2ME-Loader/issues/117">#117</a> Graphical Bug., Audio Bug | NT   |  240x320  |  P  |
 | Splinter Cell | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image.  | NT   | 176x208  | P  |  
-| Splinter Cell Conviction   | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image. [▣](https://user-images.githubusercontent.com/22563129/36175011-0fcba2e8-1149-11e8-9cbd-7f50f246ccce.png)| T  |   480x800 |  L | 
+| Splinter Cell Conviction   | <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a> Repetitive Image. | T  |   480x800 |  L | 
 | Spore Origins|WhiteScreen only|T|640x360|L|
 | The Darkest Fear  | <a href="/../nikita36078/J2ME-Loader/issues/161">#161</a> Sound Issue. |   NT |  240x320  |   P | 
 | Tony Hawk Vert | Resize the screen to 240x400 to avoid graphical bug. |  T  |  480x800 | P   |
 | Tower Bloxx 3D  |   <a href="/../nikita36078/J2ME-Loader/issues/120">#120</a>  Texture Problem. | NT   |  240x320  |    P|  
 | Tower Bloxx Revolution | <a href="/../nikita36078/J2ME-Loader/issues/123">#123</a> Graphical Bug.    |  T  |  360x640  |  P  | 
 | Warcraft 3 RUS |  <a href="/../nikita36078/J2ME-Loader/issues/96">#96</a>   | NT | 240x320  | P  |     
-| World at Arms | Arrow Buttons<br/>J2ME Loader: [▣](https://user-images.githubusercontent.com/36059629/35845251-8dcaa28c-0b4c-11e8-98cd-c3f4b90d64c1.jpg)<br/>(PC)KEmulator: [▣](https://user-images.githubusercontent.com/36059629/35848059-99a60ae6-0b57-11e8-8baa-ce23280ac2f9.png)|T|640x360|L| 
+| World at Arms | <a href="/../nikita36078/J2ME-Loader/issues/598">#598</a>  Arrow Buttons|T|640x360|L| 
 |    |    |    |     |    | 
 </p><br/></details>
 <!-- ...↑ this line--> 
