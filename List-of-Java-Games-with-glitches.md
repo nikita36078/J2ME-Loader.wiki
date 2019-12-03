@@ -42,7 +42,7 @@
 | Galaxy on Fire 3D |    Menu Screen Flicker (Enable Immediate Processing)| NT   |240x320    | P   |
 | Galaxy on Fire 2 3D |    Menu Screen Flicker (Enable Immediate Processing)| NT   |240x320    | P   |
 | Gish  |  <a href="/../nikita36078/J2ME-Loader/issues/140">#140</a> Hanging Problem.  | NT    |    -|   P |
-| God of War |  <a href="/../nikita36078/J2ME-Loader/issues/119">#119</a>, <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  (Same issue like arrow button graphical bug from no. 3) Flip image, Slow FPS<br>(Recommended Midlet Version for fast fps: 1.4.32)|NT    | 240x320  | P   |
+| God of War |  <a href="/../nikita36078/J2ME-Loader/issues/119">#119</a>, <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>  Flip image, Slow FPS<br>(Recommended Midlet Version for fast fps: 1.4.32)|NT    | 240x320  | P   |
 | Heroes of War Sandstorm | <a href="/../nikita36078/J2ME-Loader/issues/128">#128</a> Crashing Issue. |  NT | 240x320  | P   | 
 | Holy Wars  | <a href="/../nikita36078/J2ME-Loader/issues/124">#124</a>Graphical Bug. | NT   |240x320    | P   |  
 | How to Train Your Dragon|<a href="/../nikita36078/J2ME-Loader/issues/106">#106</a> Fickering, Freezing Issue|-|-|-|
