@@ -169,7 +169,7 @@
 
 \- If you want to update/add games to the list, copy the ff code below and paste it to the table.<br>
 **Format:**<br>| Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
-<br> **Code.**
+<br> **Code:**
 ```
 | Game | <a href="/../nikita36078/J2ME-Loader/issues/0">#0</a> Issue | NT | 240x320 | P |
 ```
