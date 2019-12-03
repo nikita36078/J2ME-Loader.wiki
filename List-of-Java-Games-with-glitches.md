@@ -167,11 +167,11 @@
 
 ***
 
-\- If you want to add games to the list, copy the ff code below and paste it to the end of the table.<br>
+\- If you want to update/add games to the list, copy the ff code below and paste it to the table.<br>
 **Format:**<br>| Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
 <br> **Code.**
 ```
-| Devil May Cry 3D | <a href="/../nikita36078/J2ME-Loader/issues/162">#162</a> Startup Error | NT | 240x320 | P |
+| Game | <a href="/../nikita36078/J2ME-Loader/issues/0">#0</a> Issue | NT | 240x320 | P |
 ```
 
 <br><br>
