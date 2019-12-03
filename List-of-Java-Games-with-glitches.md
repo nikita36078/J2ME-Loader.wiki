@@ -7,7 +7,7 @@
 [ <a  href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-bot">Bottom</a> ]
 </p>
 
-## List of Buggy/Unplayable Games
+## List of Games with Bugs
 
 <table>
 <td >
