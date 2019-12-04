@@ -152,7 +152,7 @@
 | Tankzors Pro|  <a href="/../nikita36078/J2ME-Loader/issues/198">#198</a> Startup Error. | -   |  -|  -  |
 | Tankzors Pro 2D|  <a href="/../nikita36078/J2ME-Loader/issues/257">#257</a> Unplayable. | NT   |    240x320|  P  |
 | Terminator Salvation|  <a href="/../nikita36078/J2ME-Loader/issues/204">#204</a> Crashing/Freezing Issue. | -   |    240x320, 360x640, 480x800|  -  |
-| Tetris Revolution | <a href="/../nikita36078/J2ME-Loader/issues/100">#100</a> Graphical Bug. | NT   |  240x320 |  P | 
+| Tetris Revolution | <a href="/../nikita36078/J2ME-Loader/issues/100">#100</a>, <a href="/../nikita36078/J2ME-Loader/issues/601">#601</a> Graphical Bug. | NT   |  240x320 |  P | 
 | The Sims 3: World Adventures|  <a href="/../nikita36078/J2ME-Loader/issues/265">#265</a> Blank Screen. | NT   |    240x320|  P|
 | Tomb Raider Legend Tokyo | <a href="/../nikita36078/J2ME-Loader/issues/127">#127</a> Graphical Bug   | NT   |   240x320  | P   | 
 | Treasure Grab|  <a href="/../nikita36078/J2ME-Loader/issues/263">#263</a> Graphical Bug. | NT   |    240x320|  P|
