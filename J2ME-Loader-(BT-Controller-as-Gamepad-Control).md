@@ -2,16 +2,13 @@
 
 <img height="240" width="420" src="https://user-images.githubusercontent.com/36059629/36943686-18718556-1fc8-11e8-87f4-19d6f8d915da.png"/>
 
-**Requirements:**
-
-```
-- 2 Android Devices
-- J2ME Loader (Java J2ME Emulator)
-- Java Games [.jar/.jad] (Non-Touchscreen)
-- Bt Controller (<a href="https://play.google.com/store/apps/details?id=softigloo.btcontroller">Download</a>
-- BT Controller Editor (For creating/editing keyboard controls.
+**Requirements:**<br>
+\- 2 Android Devices<br>
+\- J2ME Loader (Java J2ME Emulator)<br>
+\- Java Games [.jar/.jad] (Non-Touchscreen)<br>
+\- Bt Controller (<a href="https://play.google.com/store/apps/details?id=softigloo.btcontroller">Download</a>)<br>
+\- BT Controller Editor (For creating/editing keyboard controls.
  Supports Keymapping)
-```
 
 **BT Controller Keyboard Controls for J2ME Loader:**<br>
 After downloading BT Controller and BT Controller Editor download your desired keyboard below. 
