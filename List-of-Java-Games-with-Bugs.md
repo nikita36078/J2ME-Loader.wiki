@@ -7,6 +7,8 @@
 [ <a  href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-bot">Bottom</a> ]
 </p>
 
+***
+
 ## List of Java Games with Bugs
 
 <table>
@@ -16,9 +18,11 @@
 </td>
 </table>
 
+<p align="left">
+Here are the list of known bugs encountered during emulation. Bugs may not always be caused by the emulator, they also vary to the version of the app or game.</p>
 <br>
 
-<details><summary>Fixed Games (Collapse)</summary><h2  id="user-content-f" align="center"><summary>Fixed</summary></h2><p>
+<details><summary><b>Fixed Games</b> <i>(Collapse)</i></summary><h2  id="user-content-f" align="center"><summary>Fixed</summary></h2><p>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
@@ -95,7 +99,7 @@
 <!-- End of Fixed table-->
 <!-- End of Fixed table-->
 
-<details><summary>Unfixed Games (Collapse)</summary><h2 id="user-content-nf"  align="center"><summary>Unfixed<summary></h2><p>
+<details><summary><b>Unfixed Games</b> <i>(Collapse)</i></summary><h2 id="user-content-nf"  align="center"><summary>Unfixed<summary></h2><p>
 
 | <h3>Game Name</h3> | <h3>Known Bugs</h3> | <h3>Game Type</h3> | <h3>Size</h3> | <h3>Orientation</h3>  | 
 | :---         |     :---      |     :---:      |     :---:      | :---:         |  
@@ -169,15 +173,16 @@
 <!-- Don't modify the code below-->
 
 ***
-
+<!--
 \- If you want to update/add games to the list, copy the ff code below and paste it to the table.<br>
 **Format:**<br>| Game Name | Thread Link + Issue | Game Type | Resolution | Orientation |
 <br> **Code:**
 ```
 | Game | <a href="/../nikita36078/J2ME-Loader/issues/0">#0</a> Issue | NT | 240x320 | P |
 ```
+-->
 
-<br><br>
 
 <p align="right">[ <a href="#user-content-f">Fixed</a> | <a href="#user-content-nf">Unfixed</a> | <a href="#user-content-top">Top</a> ]
+
 </p>
