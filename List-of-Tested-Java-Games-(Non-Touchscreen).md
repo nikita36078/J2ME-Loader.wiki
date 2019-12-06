@@ -63,12 +63,12 @@
 |      |      |      |      |
 
 <a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Tested-Java-Games-(Touchscreen)">List of Tested Java Games (Touchscreen)</a><br>
-<a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Java-Games-with-glitches">List of Java Games w/ Glitches</a><br>
+<a href="https://github.com/nikita36078/J2ME-Loader/wiki/List-of-Java-Games-with-Bugs">List of Java Games with Bugs</a><br>
 
 ## **Recommended Devices for Java Games Source:**
 >**\- Nokia 5800 Xpress Music** - 360x640/640x360  
 **\- Samsung GT-5230** - 240x400  
-**\- Nokia 6300, Nokia 5300, N73, N95** - 240x320
+**\- SE K800i, Nokia 6280, Nokia 6300, Nokia 5300, N73, N95** - 240x320
 
 <a name="Bottom" id="user-content-bot"></a>
 <a href="#user-content-top">Go to top</a>
