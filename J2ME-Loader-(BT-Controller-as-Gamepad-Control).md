@@ -7,12 +7,14 @@
 \- Bt Controller (<a href="https://play.google.com/store/apps/details?id=softigloo.btcontroller">Download</a>)<br>
 
 **BT Controller Keyboard Controls for J2ME Loader:**<br>
-Download your desired keyboard below. Click the image to go to the download page.
+Download your desired keyboard below. Click the image to go to the download page.<br>
 
-**Keyboards**<br><br>
+**Keyboards**<br>
+
 (Portrait)<br>
-<a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME03"><img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495365&imagefilename=j2me03.png"/></a><br><br>
-(Landscape) <br><a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME01"><img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495123&imagefilename=j2me01.png"/></a><br>
+<a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME03"><img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495365&imagefilename=j2me03.png"/></a><br>
+
+(Landscape)<br><a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME01"><img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495123&imagefilename=j2me01.png"/></a><br>
 <a href="http://soft-igloo.com/btcontroller/viewController.php?ControllerName=J2ME02"><img height="128" width="220" src="http://soft-igloo.com/btcontroller/viewImage.php?controllerid=1520495258&imagefilename=j2me02.png"/></a><br>
 
 **Others**<br>
