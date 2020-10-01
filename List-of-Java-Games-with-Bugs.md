@@ -136,7 +136,6 @@ Here are the list of known bugs encountered during emulation. Bugs may not alway
 | Ghost Recon: Future Soldier|  <a href="/../nikita36078/J2ME-Loader/issues/256">#256</a> Sound Bug. | NT   |    240x320|  P
 | Guitar Hero 5 | <a href="/../nikita36078/J2ME-Loader/issues/118">#118</a> Slow Fps | T   |   360x640|  -  |   
 | Hummer, Jump and Race 3D |  <a href="/../nikita36078/J2ME-Loader/issues/164">#164</a> Graphical Bug   | NT   |   320x240|L   | 
-| Ice Age 2 - Arctic Slide | <a href="/../nikita36078/J2ME-Loader/issues/226">#226</a> Crashing Issue.  |  NT | 240x320   |  P | 
 | Killing Machine Nazi Zombies 3D|  <a href="/../nikita36078/J2ME-Loader/issues/262">#262</a> Converting Issue. | NT   |    240x320|  P|
 | King of Fighter 2013|  <a href="/../nikita36078/J2ME-Loader/issues/216">#216</a> | -   |    360x640|  P  |
 | Metal Gear Acid 3D|  <a href="/../nikita36078/J2ME-Loader/issues/241">#241</a> Freezing Issue. | NT   |    240x320|  P  |
