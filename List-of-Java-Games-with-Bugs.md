@@ -77,6 +77,7 @@ Here are the list of known bugs encountered during emulation. Bugs may not alway
 | Ridge Racer | <a href="/../nikita36078/J2ME-Loader/issues/568">#568</a> Crashing Issue.  | NT   |  ALL  | P  |  
 |  Risk| <a href="/../nikita36078/J2ME-Loader/issues/529">#529</a> Startup Problem  | NT   | 240x320 | P  |  
 | Samurai Jack Samurai Showdown | <a href="/../nikita36078/J2ME-Loader/issues/542">#542</a> Crashing Isssue | NT   | 176x220  | P  | 
+| Snake Ex2 | <a href="/../nikita36078/J2ME-Loader/issues/661">#661</a> Graphical Bug | NT   | 128x128 | -  |
 |  Shadow of Egypt 3D | <a href="/../nikita36078/J2ME-Loader/issues/546">#546</a> Spinning Bug | NT   | 240x320  | P  |  
 | Silent Hill 1 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Freezing Issue. |  NT|320x240<br/>240x400  |  L<br/>P  | 
 | Silent Hill 2 |  <a href="/../nikita36078/J2ME-Loader/issues/114">#114</a> Freezing Issue |  NT|320x240<br/>240x400  |  L<br/>P  | 
